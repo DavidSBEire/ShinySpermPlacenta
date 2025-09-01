@@ -1,0 +1,57 @@
+﻿Gene,GeneName,Type,miRNA,Phenotype
+DENND1A,DENN domain-containing protein 1A,,miR-301a-3p,abnormal placenta morphology
+WDCP,WD repeat and coiled-coil-containing protein,,miR-29a-3p,abnormal placenta size
+MYH10,Myosin-10,enzyme,miR-3473d; miR-142a-3p; miR-200a-3p,abnormal placenta size
+ADAMTS6,ADAM metallopeptidase with thrombospondin type 1 motif 6,peptidase,miR-29a-3p; miR-200b-3p; miR-382-3p; miR-23b-3p; miR-203-3p; miR-200c-3p; miR-23a-3p; miR-429-3p,abnormal placenta vasculature; abnormal placenta morphology
+ADAR,Double-stranded RNA-specific adenosine deaminase,enzyme,miR-222-3p; miR-221-3p; miR-206-3p,abnormal placenta size
+AFF4,AF4/FMR2 family member 4,transcription regulator,miR-3473f; miR-204-3p; miR-382-3p; miR-203-3p,abnormal placenta vasculature; abnormal placenta morphology
+CACNA2D2,Voltage-dependent calcium channel subunit alpha-2/delta-2,ion channel,let-7g-3p,abnormal placenta morphology
+CAND1,Cullin-associated NEDD8-dissociated protein 1,transcription regulator,miR-34c-3p; miR-34b-3p; miR-152-3p; miR-148a-3p; let-7b-3p; let-7c-2-3p; let-7a-1-3p,abnormal placenta morphology
+CCDC25,Coiled-coil domain-containing protein 25,,miR-93-3p,abnormal placenta vasculature; abnormal placenta morphology
+CEP290,Centrosomal protein of 290 kDa,transcription regulator,miR-3473f,abnormal placenta morphology
+COL27A1,Collagen alpha-1,,miR-25-3p; miR-92b-3p; miR-29a-3p,abnormal placenta vasculature; abnormal placenta morphology
+COX7C,"Cytochrome c oxidase subunit 7C, mitochondrial",enzyme,miR-21b,abnormal placenta physiology; abnormal placenta size; abnormal placenta development; abnormal placenta morphology
+CXCR4,C-X-C chemokine receptor type 4,G-protein coupled receptor,miR-382-3p; let-7g-3p,abnormal placenta size; abnormal placenta morphology
+DNMT3B,DNA,enzyme,miR-29a-3p,abnormal placenta vasculature; abnormal placenta morphology
+EBF1,Transcription factor COE1,transcription regulator,miR-1931; miR-743b-3p; miR-183-3p,abnormal placenta morphology
+EBF2,Transcription factor COE2,transcription regulator,let-7g-3p,abnormal placenta vasculature; abnormal placenta morphology
+ESRP1,Epithelial splicing regulatory protein 1,,miR-23b-3p; miR-23a-3p,abnormal placenta vasculature; abnormal placenta morphology
+FGFR1OP2,FGFR1 oncogene partner 2 homolog,,miR-192-3p,abnormal placenta size; abnormal placenta vasculature; abnormal placenta morphology
+INTS10,Integrator complex subunit 10,,miR-672-3p; miR-451a,abnormal placenta physiology; abnormal chorioallantoic fusion
+ITGA3,Integrin alpha-3,,miR-3473f,abnormal placenta size; abnormal placenta morphology
+JUN,Transcription factor Jun,transcription regulator,miR-200b-3p; miR-200c-3p; miR-429-3p,abnormal placenta morphology
+KIF2A,Kinesin-like protein KIF2A,,miR-1981-3p; miR-672-3p; miR-203-3p; miR-206-3p,abnormal placenta morphology
+KRIT1,Krev interaction trapped protein 1,,miR-21a-3p; let-7g-3p; miR-96-3p,abnormal placenta physiology; abnormal chorioallantoic fusion
+LOX,Protein-lysine 6-oxidase,enzyme,miR-935; miR-29a-3p,abnormal placenta morphology
+MAB21L2,Protein mab-21-like 2,,miR-125a-3p; miR-23b-3p; miR-23a-3p,abnormal placenta vasculature; abnormal placenta morphology
+MAF,Transcription factor Maf,transcription regulator,miR-301a-3p,abnormal placenta vasculature; abnormal placenta morphology
+MAPK6,Mitogen-activated protein kinase 6,kinase,miR-7222-3p; miR-222-3p; miR-221-3p,abnormal placenta morphology
+MLLT10,Protein AF-10,transcription regulator,miR-152-3p; let-7b-3p; miR-148a-3p; let-7c-2-3p; let-7a-1-3p; let-7f-2-3p,abnormal placenta vasculature; abnormal placenta morphology
+MYCBP2,E3 ubiquitin-protein ligase MYCBP2,enzyme,miR-25-3p; miR-92b-3p; let-7b-3p; let-7f-2-3p; let-7c-2-3p; let-7a-1-3p,abnormal placenta vasculature; abnormal placenta morphology
+MYO18A,Unconventional myosin-XVIIIa,,miR-3473d; miR-92b-3p,abnormal placenta size
+NCOA2,Nuclear receptor coactivator 2,transcription regulator,let-7b-3p; miR-23b-3p; miR-23a-3p; miR-200a-3p; let-7c-2-3p; let-7a-1-3p; miR-21b,abnormal placenta vasculature; abnormal placenta morphology
+NCOR2,Nuclear receptor corepressor 2,transcription regulator,miR-182-3p,abnormal placenta vasculature; abnormal placenta morphology
+NOG,Noggin,growth factor,miR-3473f; miR-152-3p; miR-148a-3p,abnormal placenta morphology
+NR6A1,Nuclear receptor subfamily 6 group A member 1,ligand-dependent nuclear receptor,miR-93-3p; miR-23b-3p; miR-23a-3p; miR-143-3p,abnormal placenta physiology; abnormal chorioallantoic fusion
+PKDCC,Extracellular tyrosine-protein kinase PKDCC,kinase,miR-1291; miR-25-3p; miR-92b-3p; miR-23b-3p; miR-23a-3p,abnormal placenta vasculature; abnormal placenta morphology
+RB1CC1,RB1-inducible coiled-coil protein 1,,let-7b-3p; miR-200a-3p; let-7c-2-3p; let-7a-1-3p,abnormal placenta vasculature; abnormal placenta morphology
+RGL1,Ral guanine nucleotide dissociation stimulator-like 1,,miR-200b-3p; miR-200c-3p; miR-203-3p; miR-429-3p,abnormal placenta vasculature; abnormal placenta morphology
+ROBO1,Roundabout homolog 1,transmembrane receptor,miR-25-3p; miR-743b-3p; miR-92b-3p; miR-152-3p; miR-29a-3p; miR-30d-3p; miR-148a-3p,abnormal placenta morphology
+ROR2,Tyrosine-protein kinase transmembrane receptor ROR2,kinase,let-7g-3p,abnormal placenta vasculature; abnormal placenta morphology
+SFMBT2,Scm-like with four MBT domains protein 2,,miR-30d-3p,abnormal placenta size; abnormal placenta morphology
+SIX1,Homeobox protein SIX1,transcription regulator,miR-743b-3p; miR-200b-3p; miR-150-3p; miR-200c-3p; miR-429-3p,abnormal placenta vasculature; abnormal placenta morphology
+SLC12A5,Solute carrier family 12 member 5,transporter,miR-25-3p; miR-92b-3p; miR-1981-3p,abnormal placenta vasculature; abnormal placenta morphology
+SSR1,Translocon-associated protein subunit alpha,,miR-152-3p; miR-148a-3p,abnormal placenta size; abnormal placenta vasculature; abnormal placenta morphology
+STAG1,Cohesin subunit SA-1,,let-7g-3p; miR-200a-3p; miR-21b,abnormal placenta vasculature; abnormal placenta morphology
+STIM1,Stromal interaction molecule 1,ion channel,miR-182-3p,abnormal placenta vasculature; abnormal placenta morphology
+TBX20,T-box transcription factor TBX20,transcription regulator,miR-92b-3p; miR-21a-3p; let-7g-3p,abnormal placenta morphology
+TCF21,Transcription factor 21,transcription regulator,miR-25-3p; miR-92b-3p,abnormal placenta vasculature; abnormal placenta morphology
+TGFBR3,Transforming growth factor beta receptor type 3,kinase,miR-23b-3p; let-7b-3p; miR-23a-3p; let-7f-2-3p; miR-206-3p; let-7c-2-3p; let-7a-1-3p,abnormal placenta vasculature; abnormal placenta morphology
+TOP2B,DNA topoisomerase 2-beta,enzyme,miR-23b-3p; miR-23a-3p,abnormal placenta morphology
+VCAN,Versican core protein,,miR-382-3p; miR-23b-3p; miR-183-3p; miR-23a-3p; miR-200a-3p,abnormal placenta morphology
+WDFY3,WD repeat and FYVE domain-containing protein 3,enzyme,miR-25-3p; miR-301a-3p; miR-92b-3p; miR-203-3p; miR-200a-3p; let-7g-3p; miR-21b,abnormal placenta morphology
+GNE,Bifunctional UDP-N-acetylglucosamine 2-epimerase/N-acetylmannosamine kinase,kinase,miR-30d-3p,abnormal placenta morphology
+GRHL2,Grainyhead-like protein 2 homolog,transcription regulator,miR-143-3p; miR-21b,abnormal placenta size; abnormal placenta morphology
+HMOX1,Heme oxygenase 1,enzyme,miR-672-3p,abnormal placenta size; abnormal placenta vasculature; abnormal placenta morphology
+SLIT2,Slit homolog 2 protein,,miR-200b-3p; miR-182-3p; miR-200c-3p; miR-429-3p,abnormal placenta vasculature; abnormal placenta morphology
+TMEM38B,Trimeric intracellular cation channel type B,ion channel,miR-382-3p; miR-21b,abnormal placenta vasculature; abnormal placenta morphology

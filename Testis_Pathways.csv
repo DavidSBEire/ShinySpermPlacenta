@@ -1,0 +1,40 @@
+﻿Pathway,p-value (-log10),Genes
+Heme Degradation,2.42,HMOX1
+Interleukin-4 and Interleukin-13 signaling,2.37,HMOX1;JAK3
+CMP-N-acetylneuraminate Biosynthesis I (Eukaryotes),2.32,GNE
+ROBO SLIT Signaling Pathway,2.22,PAX6;SLIT2
+Pancreatic Adenocarcinoma Signaling,2.22,HMOX1;JAK3
+Iron homeostasis signaling pathway,2.14,HMOX1;JAK3
+Interleukin-9 signaling,2.07,JAK3
+Preeclampsia Signaling Pathway,2.03,HMOX1;JAK3
+Formation of the anterior neural plate,1.98,PAX6
+Transcriptional Regulatory Network in Embryonic Stem Cells,1.98,JAK3;PAX6
+Dolichyl-diphosphooligosaccharide Biosynthesis,1.94,ALG8
+Interleukin-15 signaling,1.88,JAK3
+Choline Biosynthesis III,1.88,HMOX1
+NFE2L2 regulating anti-oxidant/detoxification enzymes,1.77,HMOX1
+Interleukin-20 family signaling,1.7,JAK3
+Insertion of tail-anchored proteins into the endoplasmic reticulum membrane,1.7,HMOX1
+Formation of the ureteric bud,1.7,SLIT2
+Interleukin-7 signaling,1.66,JAK3
+Metabolism of porphyrins,1.66,HMOX1
+"Incretin synthesis, secretion, and inactivation",1.63,PAX6
+RAF/MAP kinase cascade,1.6,JAK3;KLB
+Signaling by ALK,1.55,JAK3
+Sialic acid metabolism,1.52,GNE
+Neuroinflammation Signaling Pathway,1.52,HMOX1;JAK3
+IL-9 Signaling,1.48,JAK3
+tRNA Charging,1.45,CARS2
+Signaling by FGFR4,1.41,KLB
+Oncostatin M Signaling,1.41,JAK3
+Regulation of beta-cell development,1.4,PAX6
+DNA damage-induced 14-3-3σ Signaling,1.4,RAD9A
+PI3K Cascade,1.38,KLB
+Netrin-1 signaling,1.38,SLIT2
+Interleukin-2 family signaling,1.38,JAK3
+Heme signaling,1.37,HMOX1
+Primary Immunodeficiency Signaling,1.36,JAK3
+iNOS Signaling,1.35,JAK3
+NLR signaling pathways,1.31,HMOX1
+"Interleukin-3, Interleukin-5 and GM-CSF signaling",1.31,JAK3
+Folate Signaling Pathway,1.3,JAK3

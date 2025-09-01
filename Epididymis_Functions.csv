@@ -1,0 +1,1001 @@
+﻿Categories,Function,p-value (-log10),Genes
+Organismal Injury and Abnormalities;Organismal Survival,Organismal death,15.29670862,ADAR;AFF4;CACNA2D2;CXCR4;DNMT3B;EBF1;ESRP1;GNE;HMOX1;ITGA3;JUN;KIF2A;KRIT1;LOX;MAB21L2;MAF;MAPK6;MYCBP2;MYH10;MYO18A;NCOA2;NCOR2;NOG;NR6A1;PKDCC;RB1CC1;ROBO1;ROR2;SIX1;SLC12A5;SLIT2;STAG1;STIM1;TBX20;TCF21;TGFBR3;TMEM38B;TOP2B
+Organismal Injury and Abnormalities;Organismal Survival,Perinatal death,13.9788107,AFF4;CXCR4;ESRP1;HMOX1;ITGA3;JUN;KIF2A;LOX;MAF;MYCBP2;MYH10;PKDCC;ROBO1;ROR2;SIX1;SLC12A5;SLIT2;STIM1;TCF21;TMEM38B;TOP2B
+Embryonic Development;Organismal Development,Development of head,11.66154351,CEP290;CXCR4;EBF1;EBF2;GRHL2;ITGA3;JUN;KIF2A;MAB21L2;MAF;MYH10;NCOR2;NOG;NR6A1;PKDCC;ROBO1;ROR2;SIX1;SLIT2;TBX20;TCF21;TGFBR3;TOP2B
+Cardiovascular Disease;Developmental Disorder;Organismal Injury and Abnormalities,Congenital heart disease,11.48545225,ADAMTS6;CEP290;CXCR4;DNMT3B;JUN;LOX;MYH10;NCOR2;ROBO1;ROR2;TBX20;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Cardiogenesis,11.37986395,ADAMTS6;CEP290;CXCR4;GRHL2;JUN;LOX;MYH10;NCOA2;NCOR2;NOG;RB1CC1;ROBO1;ROR2;SLIT2;TBX20;TGFBR3;VCAN
+Developmental Disorder;Organismal Injury and Abnormalities,Dysgenesis,10.93930216,CACNA2D2;EBF2;ESRP1;HMOX1;ITGA3;JUN;LOX;MAPK6;MYCBP2;MYH10;NCOA2;NOG;ROR2;SIX1;TBX20;TCF21;TGFBR3
+Organismal Injury and Abnormalities,Abnormal morphology of head,10.3635121,CACNA2D2;CEP290;CXCR4;DNMT3B;EBF1;EBF2;ESRP1;ITGA3;JUN;KIF2A;MAB21L2;MAF;MYCBP2;MYH10;NCOR2;NOG;PKDCC;ROBO1;ROR2;SIX1;TOP2B
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of heart septum,10.326058,ADAMTS6;CXCR4;MYH10;NOG;ROBO1;ROR2;SLIT2;TBX20;TGFBR3
+Embryonic Development;Organismal Development,Development of body trunk,9.987162775,ADAMTS6;ADAR;CEP290;CXCR4;GRHL2;JUN;LOX;MAPK6;MYH10;NCOA2;NCOR2;NOG;PKDCC;RB1CC1;ROBO1;ROR2;SIX1;SLIT2;TBX20;TCF21;TGFBR3;TMEM38B;VCAN
+Developmental Disorder;Organismal Injury and Abnormalities,Aplasia or hypoplasia,9.943095149,CACNA2D2;EBF2;ESRP1;ITGA3;JUN;LOX;MAPK6;MYCBP2;MYH10;NCOA2;NOG;ROR2;SIX1;TBX20;TCF21;TGFBR3
+Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia,9.431798276,CACNA2D2;EBF2;ESRP1;ITGA3;JUN;LOX;MAPK6;MYH10;NCOA2;NOG;ROR2;SIX1;TBX20;TCF21;TGFBR3
+Organismal Injury and Abnormalities,Abnormal morphology of thoracic cavity,9.317854924,ADAR;AFF4;CXCR4;HMOX1;ITGA3;JUN;LOX;MYH10;NCOA2;NCOR2;NR6A1;RB1CC1;ROBO1;ROR2;SIX1;TBX20;TCF21;TGFBR3;TMEM38B
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of muscle,9.060980224,CACNA2D2;CXCR4;JUN;LOX;MYH10;NCOA2;NOG;SIX1;SLIT2;STIM1;TBX20;TCF21;TGFBR3
+Organismal Injury and Abnormalities;Organismal Survival,Neonatal death,9.041436117,AFF4;CXCR4;ESRP1;ITGA3;KIF2A;MYCBP2;MYH10;PKDCC;ROBO1;ROR2;SLC12A5;TCF21;TMEM38B;TOP2B
+Respiratory System Development and Function,Respiratory system development,8.866461092,EBF2;GRHL2;LOX;MAPK6;NCOA2;NCOR2;NOG;PKDCC;ROBO1;SIX1;TCF21;TMEM38B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of nervous system,8.70333481,CACNA2D2;CEP290;CXCR4;EBF1;EBF2;ITGA3;JUN;KIF2A;MAB21L2;MYCBP2;MYH10;NCOR2;NR6A1;ROBO1;ROR2;SIX1;SLC12A5;TOP2B;VCAN
+Cardiovascular Disease;Developmental Disorder;Organismal Injury and Abnormalities,Ventricular septal defect,8.610833916,CXCR4;DNMT3B;JUN;MYH10;NCOR2;ROBO1;ROR2;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of heart ventricle,8.373659633,CXCR4;GRHL2;NOG;ROBO1;ROR2;SLIT2;TBX20;TGFBR3
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of striated muscle,8.216096421,JUN;LOX;MYH10;NCOA2;NOG;SIX1;STIM1;TBX20;TCF21;TGFBR3
+Organismal Injury and Abnormalities,Abnormal morphology of body cavity,7.962573502,ADAR;AFF4;CXCR4;EBF2;GNE;HMOX1;ITGA3;JUN;LOX;MYH10;NCOA2;NCOR2;NR6A1;PKDCC;RB1CC1;ROBO1;ROR2;SIX1;SLIT2;TBX20;TCF21;TGFBR3;TMEM38B
+Cardiovascular System Development and Function,Morphogenesis of cardiovascular system,7.853871964,GRHL2;JUN;LOX;NCOR2;NOG;ROBO1;SIX1;SLIT2;TBX20;TGFBR3
+Organismal Development,Size of head,7.815308569,EBF1;KIF2A;MAF;MYCBP2;NOG;ROBO1;ROR2;SIX1;TGFBR3;TOP2B
+Cardiovascular System Development and Function;Organismal Development,Development of artery,7.774690718,ADAMTS6;CXCR4;HMOX1;JUN;LOX;MYH10;NOG;ROBO1
+Embryonic Development;Organismal Development,Morphogenesis of embryo,7.735182177,GRHL2;JUN;MAB21L2;NOG;PKDCC;ROR2;SIX1;TBX20;TCF21;TGFBR3
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of brain,7.628932138,CEP290;CXCR4;EBF2;GRHL2;ITGA3;KIF2A;MYH10;NCOR2;NOG;NR6A1;ROBO1;SLIT2;TBX20;TOP2B
+Organismal Development,Morphology of head,7.575118363,DNMT3B;EBF1;ITGA3;KIF2A;MAF;MYCBP2;NOG;ROBO1;ROR2;SIX1;TGFBR3;TOP2B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of brain,7.505845406,CACNA2D2;CEP290;CXCR4;EBF1;EBF2;ITGA3;JUN;KIF2A;MYCBP2;MYH10;NCOR2;ROBO1;TOP2B
+Cellular Movement,Invasion of cells,7.401209493,CXCR4;DNMT3B;HMOX1;ITGA3;JUN;LOX;MYH10;NCOA2;ROBO1;SLIT2;TGFBR3
+Embryonic Development;Nervous System Development and Function;Organismal Development,Development of central nervous system,7.400116928,CEP290;CXCR4;EBF2;GRHL2;ITGA3;KIF2A;MYH10;NCOR2;NOG;NR6A1;ROBO1;SLIT2;TBX20;TOP2B;VCAN
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Formation of lung,7.356547324,GRHL2;LOX;MAPK6;NCOA2;NCOR2;NOG;PKDCC;ROBO1;TCF21;TMEM38B
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Development of neurons,7.183096161,CACNA2D2;CXCR4;EBF2;ITGA3;JUN;KIF2A;LOX;MAPK6;MYCBP2;MYH10;NOG;ROBO1;ROR2;SIX1;SLIT2;TOP2B
+Cardiovascular System Development and Function;Organismal Development,Development of aorta,7.04383157,ADAMTS6;CXCR4;JUN;LOX;MYH10;ROBO1
+Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia of organ,7.004364805,CACNA2D2;EBF2;ITGA3;LOX;MAPK6;MYH10;NCOA2;NOG;SIX1;TBX20;TCF21;TGFBR3
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of forebrain,6.91721463,EBF1;EBF2;JUN;KIF2A;MYCBP2;MYH10;NCOR2;ROBO1;TOP2B
+Developmental Disorder;Organismal Injury and Abnormalities,Thoracic hypoplasia,6.68613278,CACNA2D2;ITGA3;LOX;MAPK6;MYH10;TBX20;TCF21;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of ventricular septum,6.645891561,CXCR4;NOG;ROBO1;ROR2;SLIT2;TGFBR3
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of cardiovascular system,6.521433504,ADAR;CXCR4;HMOX1;ITGA3;JUN;KRIT1;LOX;MYH10;NCOA2;NCOR2;NR6A1;RB1CC1;TBX20;TGFBR3;TMEM38B
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of connective tissue cells,6.450996738,ADAR;AFF4;EBF1;EBF2;JUN;LOX;MAF;NCOR2;NOG;PKDCC;ROR2;SIX1;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organismal Development;Tissue Development,Morphogenesis of outflow tract,6.294136288,JUN;NOG;SIX1;TBX20;TGFBR3
+Embryonic Development;Organismal Development;Tissue Development,Morphogenesis of embryonic tissue,6.147520006,JUN;NOG;ROR2;SIX1;TBX20;TCF21;TGFBR3
+Cellular Movement,Migration of cells,6.075720714,CXCR4;EBF1;EBF2;GRHL2;HMOX1;ITGA3;JUN;LOX;MYH10;NCOA2;NOG;RB1CC1;ROBO1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;TOP2B;VCAN
+Organismal Injury and Abnormalities;Respiratory Disease,Respiratory failure,6.028260409,MAPK6;ROBO1;SLC12A5;STIM1;TMEM38B;TOP2B
+Cardiovascular Disease;Developmental Disorder;Organismal Injury and Abnormalities,Perimembranous ventricular septal defect,6.023650021,CXCR4;MYH10;ROBO1;ROR2
+Organismal Injury and Abnormalities,Abnormal morphology of mediastinum,5.966576245,ADAR;CXCR4;HMOX1;JUN;LOX;MYH10;NCOA2;NCOR2;NR6A1;RB1CC1;SIX1;TBX20;TGFBR3;TMEM38B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of metencephalon,5.913640169,CACNA2D2;CEP290;CXCR4;EBF1;EBF2;KIF2A;MYH10
+Cardiovascular System Development and Function;Organismal Development,Formation of blood vessel,5.818156412,ADAMTS6;CXCR4;JUN;MYH10;ROBO1;TGFBR3
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of telencephalon,5.782516056,CXCR4;EBF2;MYH10;NCOR2;SLIT2;TBX20;TOP2B
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of heart ventricle,5.774690718,GRHL2;NOG;ROBO1;SLIT2;TGFBR3
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of respiratory system,5.663540266,AFF4;ITGA3;LOX;MYCBP2;ROBO1;ROR2;SIX1;TCF21;TMEM38B
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of muscle tissue,5.632644079,CACNA2D2;JUN;LOX;MYH10;NCOA2;STIM1;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of heart,5.565431096,GRHL2;NCOR2;NOG;ROBO1;SLIT2;TBX20;TGFBR3
+Respiratory System Development and Function,Development of respiratory tract,5.537602002,EBF2;GRHL2;PKDCC;SIX1;TCF21;TMEM38B
+Developmental Disorder;Organismal Injury and Abnormalities;Respiratory Disease,Hypoplasia of lung,5.457174573,ITGA3;LOX;MAPK6;TCF21
+Organismal Injury and Abnormalities;Respiratory Disease,Atelectasis,5.438898616,CXCR4;LOX;MAPK6;SLC12A5;TMEM38B
+Gene Expression,Transcription,5.417936637,DNMT3B;EBF1;EBF2;GRHL2;JUN;LOX;MAF;NCOA2;NCOR2;NOG;NR6A1;ROBO1;ROR2;SIX1;SLIT2;TBX20;TCF21;TGFBR3
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of forebrain,5.393618635,CXCR4;EBF2;MYH10;NCOR2;NOG;SLIT2;TBX20;TOP2B
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Maturation of lung,5.338187314,MAPK6;NCOR2;ROBO1
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of lung,5.269217724,AFF4;ITGA3;LOX;ROBO1;ROR2;TCF21;TMEM38B
+Nervous System Development and Function,Development of trigeminal ganglion,5.225483034,ROBO1;SIX1;SLIT2
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of ventricular septum,5.191114133,NOG;ROBO1;SLIT2;TGFBR3
+Embryonic Development;Organismal Development;Tissue Development,Formation of atrioventricular canal cushion,5.121478204,NOG;ROBO1;TBX20
+Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of sensory organ,5.117475462,EBF1;EBF2;GRHL2;ITGA3;MAB21L2;MAF;ROBO1;ROR2;SIX1;SLIT2
+Gene Expression,Expression of RNA,5.1123827,DNMT3B;EBF1;EBF2;GRHL2;JUN;LOX;MAF;NCOA2;NCOR2;NOG;NR6A1;ROBO1;ROR2;SIX1;SLIT2;TBX20;TCF21;TGFBR3
+Cancer;Organismal Injury and Abnormalities,Growth of tumor,5.110138279,ADAMTS6;ADAR;AFF4;CCDC25;CXCR4;DNMT3B;GRHL2;HMOX1;JUN;LOX;MAF;MYH10;NCOA2;RB1CC1;ROBO1;SIX1;SLC12A5;TGFBR3;VCAN
+Cardiovascular System Development and Function;Organismal Development,Angiogenesis,5.081445469,ADAMTS6;CXCR4;HMOX1;JUN;KRIT1;LOX;MYH10;NCOA2;NOG;ROBO1;SIX1;SLIT2;TBX20;TGFBR3
+Cellular Movement;Nervous System Development and Function,Migration of neurons,5.056505484,CXCR4;EBF1;EBF2;ITGA3;MYH10;SLIT2;TOP2B
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of heart,5.04769199,ADAR;CXCR4;HMOX1;JUN;MYH10;NCOA2;NCOR2;NR6A1;RB1CC1;TBX20;TGFBR3;TMEM38B
+Cancer;Organismal Injury and Abnormalities;Reproductive System Disease,Metastasis of cervical cancer cell lines,5.025488307,CXCR4;HMOX1;SIX1
+Cellular Movement;Nervous System Development and Function,Guidance of axons,5.014573526,CXCR4;MYCBP2;MYH10;NOG;ROBO1;SLIT2
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of muscle cells,4.958607315,CACNA2D2;JUN;LOX;MYH10;NCOA2;STIM1
+Organismal Injury and Abnormalities,Abnormal morphology of abdomen,4.931814138,ADAR;EBF2;GNE;HMOX1;ITGA3;JUN;MYH10;PKDCC;RB1CC1;ROR2;SIX1;SLC12A5;SLIT2;TCF21;TGFBR3
+Cell Morphology;Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Morphogenesis of neurons,4.8569852,ITGA3;JUN;KIF2A;LOX;MAPK6;MYCBP2;MYH10;ROBO1;ROR2;SLIT2;TOP2B
+Gene Expression,Activation of DNA endogenous promoter,4.806875402,DNMT3B;EBF1;EBF2;GRHL2;JUN;MAF;NCOA2;NCOR2;NOG;NR6A1;SIX1;TBX20;TCF21
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of cerebellum,4.798602876,CACNA2D2;CEP290;CXCR4;EBF2;KIF2A;MYH10
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of coronary vessel,4.759450752,ADAMTS6;MYH10;ROBO1;TGFBR3
+Cardiovascular System Development and Function;Organismal Development,Vasculogenesis,4.759450752,ADAMTS6;CXCR4;HMOX1;JUN;LOX;MYH10;NCOA2;NOG;ROBO1;SLIT2;TBX20;TGFBR3
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of cardiac muscle,4.725842151,JUN;MYH10;NOG;TBX20;TGFBR3
+Cancer;Organismal Injury and Abnormalities,Non-hematological solid tumor,4.684029655,CXCR4;DNMT3B;ESRP1;HMOX1;JUN;KRIT1;NOG;ROBO1;SFMBT2;SIX1;STAG1;TGFBR3;TOP2B;VCAN
+Cellular Growth and Proliferation;Tissue Development,Proliferation of neural cells,4.663540266,CXCR4;KIF2A;MYH10;NCOR2;NOG;ROBO1;SIX1;SLIT2;STIM1;VCAN
+Cellular Development;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development;Visual System Development and Function,Differentiation of type 2 OFF-cone bipolar cells,4.630784143,EBF1;EBF2
+Cellular Development;Tissue Development;Visual System Development and Function,Differentiation of retinal progenitor cells,4.630784143,EBF1;EBF2
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of pulmonary valve,4.630784143,ROBO1;SLIT2;TBX20
+Nervous System Development and Function,Sensory system development,4.616184634,CXCR4;EBF1;EBF2;ITGA3;MAB21L2;MAF;ROBO1;SIX1;SLIT2
+Cancer;Organismal Injury and Abnormalities,Non rhabdoid tumor,4.498940738,DNMT3B;EBF1;ESRP1;HMOX1;JUN;KRIT1;NCOR2;NOG;ROBO1;SIX1;SLIT2;STAG1;VCAN
+Gene Expression,Transcription of DNA,4.48148606,DNMT3B;EBF1;EBF2;GRHL2;JUN;MAF;NCOA2;NCOR2;NOG;NR6A1;ROR2;SIX1;TBX20;TCF21
+Cancer;Organismal Injury and Abnormalities,Solid tumor,4.480172006,CCDC25;CXCR4;DNMT3B;ESRP1;HMOX1;ITGA3;JUN;KRIT1;MAF;NCOR2;NOG;ROBO1;ROR2;SFMBT2;SIX1;SLC12A5;STAG1;TGFBR3;TOP2B;VCAN
+Cardiovascular System Development and Function,Morphology of cardiovascular system,4.447331784,CXCR4;HMOX1;KRIT1;LOX;MAPK6;MYH10;NOG;TCF21
+Nervous System Development and Function;Organ Morphology;Organismal Development,Morphology of brain,4.438898616,EBF1;ITGA3;KIF2A;MYCBP2;NOG;ROBO1;TOP2B
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of pulmonary alveolus,4.378823718,AFF4;ROBO1;ROR2;TCF21;TMEM38B
+Nervous System Development and Function,Morphology of nervous system,4.364516253,CACNA2D2;EBF1;ITGA3;KIF2A;MYCBP2;MYH10;NOG;ROBO1;TOP2B
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Proliferation of neuronal cells,4.3400838,CXCR4;KIF2A;MYH10;NOG;ROBO1;SIX1;SLIT2;VCAN
+Embryonic Development;Organismal Development;Tissue Development,Development of tail bud,4.330683119,ROBO1;SLIT2
+Cellular Movement;Nervous System Development and Function,Guidance of thalamocortical axons,4.330683119,ROBO1;SLIT2
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of ophthalmic branch of trigeminal ganglion,4.330683119,ROBO1;SLIT2
+Cellular Movement;Nervous System Development and Function,Guidance of motor axons,4.330683119,CXCR4;MYCBP2;NOG
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development,Stratification of cerebral cortex,4.330683119,ITGA3;KIF2A;TOP2B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of telencephalon,4.324221658,EBF1;MYCBP2;MYH10;NCOR2;ROBO1;TOP2B
+Developmental Disorder;Hereditary Disorder;Organismal Injury and Abnormalities,Familial congenital malformation,4.252588192,EBF2;ITGA3;JUN;ROR2;TCF21;TGFBR3
+Cancer,Cell transformation,4.235823868,CXCR4;DNMT3B;EBF1;ESRP1;GRHL2;HMOX1;ITGA3;JUN;LOX;NCOR2;ROBO1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cell-To-Cell Signaling and Interaction,Response of macrophage cancer cell lines,4.227678293,HMOX1;KIF2A;NCOA2
+Nervous System Development and Function;Organ Morphology;Organismal Development,Size of brain,4.202732459,EBF1;KIF2A;MYCBP2;NOG;ROBO1;TOP2B
+Cancer;Organismal Injury and Abnormalities,Cancer,4.197226275,CXCR4;DNMT3B;EBF1;ESRP1;GRHL2;HMOX1;ITGA3;JUN;NCOR2;RB1CC1;ROBO1;ROR2;SFMBT2;SIX1;SLIT2;STAG1;STIM1;TGFBR3;TOP2B;VCAN
+Nervous System Development and Function;Organ Morphology;Organismal Development,Size of forebrain,4.181774106,EBF1;MYCBP2;NOG;ROBO1
+Cancer;Organismal Injury and Abnormalities,Neoplasia of tumor cell lines,4.178486472,CXCR4;DNMT3B;ESRP1;GRHL2;HMOX1;ITGA3;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cellular Growth and Proliferation,Colonization,4.159893906,HMOX1;ITGA3;LOX;NCOA2
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Neuritogenesis,4.148130399,ITGA3;JUN;KIF2A;LOX;MAPK6;MYH10;ROBO1;ROR2;SLIT2;TOP2B
+Organismal Injury and Abnormalities,Abnormal morphology of epithelial tissue,4.144480844,ITGA3;JUN;LOX;MAB21L2;NCOA2;RB1CC1;ROR2;SIX1;TMEM38B
+Cellular Development;Tissue Development,Differentiation of epithelial cells,4.116906641,GRHL2;MAPK6;NCOR2;NOG;SIX1;TCF21;TMEM38B
+Hematological Disease;Organismal Injury and Abnormalities,Cyanosis,4.110698297,LOX;PKDCC;ROR2;TCF21;TMEM38B
+Cell Morphology,Abnormal morphology of subcellular,4.105683937,EBF2;HMOX1;ITGA3;KIF2A;KRIT1;LOX;MYCBP2;MYH10;ROBO1;SLC12A5;VCAN
+Gene Expression,Transcription of RNA,4.074172425,DNMT3B;EBF1;EBF2;GRHL2;JUN;MAF;NCOA2;NCOR2;NOG;NR6A1;ROR2;SIX1;TBX20;TCF21
+Cell Morphology;Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of neurites,4.050122296,EBF2;KIF2A;MYH10;ROBO1;SLC12A5;VCAN
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of aortic valve,4.044793462,ROBO1;SLIT2;TBX20
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Outgrowth of neurons,4.031984286,KIF2A;MYH10;NOG;ROBO1;SLIT2;VCAN
+Cancer;Organismal Injury and Abnormalities,Metastasis of cells,4.008330993,CXCR4;DNMT3B;ESRP1;HMOX1;ITGA3;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Axonogenesis,3.987162775,JUN;KIF2A;MYH10;ROR2;SLIT2;TOP2B
+Organismal Injury and Abnormalities;Respiratory Disease,Lower respiratory tract disorder,3.987162775,AFF4;LOX;ROBO1;ROR2;TCF21;TMEM38B
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development;Visual System Development and Function,Formation of eye,3.93930216,EBF1;EBF2;ITGA3;MAB21L2;MAF;ROBO1;SLIT2
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of striated muscle cells,3.899629455,JUN;MYH10;NCOA2;STIM1
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphogenesis of cardiac muscle,3.847711656,NOG;TBX20;TGFBR3
+Embryonic Development;Organismal Development;Tissue Development,Development of anlage,3.847711656,ROBO1;ROR2;SLIT2
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of ureter,3.847711656,ITGA3;SIX1;SLIT2
+Embryonic Development;Organ Development;Organismal Development;Renal and Urological System Development and Function;Tissue Development,Development of metanephros,3.826813732,NOG;SIX1;SLIT2;TCF21
+Cancer;Cardiovascular Disease;Organismal Injury and Abnormalities,Vascular tumor,3.812479279,KRIT1;STAG1;VCAN
+Cancer;Organismal Injury and Abnormalities,Cancer of cells,3.795880017,CXCR4;DNMT3B;EBF1;ESRP1;HMOX1;ITGA3;NCOR2;ROBO1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Organ Development;Tissue Development,Outgrowth of dorsal root ganglion cells,3.790484985,SLIT2;VCAN
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Development of sensory projections,3.790484985,ROBO1;SLIT2
+Tissue Morphology,Quantity of cells,3.774690718,ADAR;CACNA2D2;CXCR4;DNMT3B;EBF1;EBF2;HMOX1;ITGA3;JUN;MAF;NCOA2;NCOR2;NOG;RB1CC1;ROR2;SIX1;SLIT2;TGFBR3;TMEM38B;VCAN
+Cancer;Organismal Injury and Abnormalities,Metastasis,3.769551079,CXCR4;DNMT3B;ESRP1;GRHL2;HMOX1;ITGA3;ROBO1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cardiovascular System Development and Function;Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Proliferation of cardiomyocytes,3.739928612,MYH10;NOG;TBX20;TGFBR3
+Cancer;Organismal Injury and Abnormalities,Non-melanoma solid tumor,3.723538196,DNMT3B;ESRP1;HMOX1;JUN;KRIT1;NCOR2;NOG;ROBO1;SFMBT2;SIX1;STAG1;TGFBR3;VCAN
+Behavior;Digestive System Development and Function,Feeding,3.71219827,CACNA2D2;EBF1;KIF2A;LOX;MYH10;NCOR2;STIM1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Congestion of vasculature,3.709965389,CXCR4;MYH10;TMEM38B
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of heart trabecula,3.665546249,NOG;TGFBR3
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of tail bud,3.665546249,NR6A1;ROR2
+Cellular Assembly and Organization;DNA Replication; Recombination; and Repair,Formation of gamma H2AX nuclear focus,3.665546249,DNMT3B;HMOX1
+Cellular Movement;Reproductive System Development and Function,Migration of primordial germ cells,3.665546249,CXCR4;ROR2
+Cancer;Organismal Injury and Abnormalities;Reproductive System Disease,Neoplasia of breast cancer cell lines,3.634512015,CXCR4;GRHL2;ITGA3;SIX1;SLIT2;TGFBR3
+Cellular Development;Cellular Growth and Proliferation;Organ Development;Skeletal and Muscular System Development and Function;Tissue Development,Proliferation of muscle cells,3.619788758,MYH10;NOG;SIX1;STIM1;TBX20;TGFBR3
+Cellular Assembly and Organization;Cellular Function and Maintenance,Organization of cytoplasm,3.59345982,CEP290;CXCR4;ITGA3;JUN;KIF2A;LOX;MAPK6;MYCBP2;MYH10;ROBO1;ROR2;SLIT2;TMEM38B;TOP2B
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of ventricular wall,3.581698709,CXCR4;MYH10;NCOR2;RB1CC1
+Organismal Development,Morphology of body cavity,3.580044252,AFF4;HMOX1;JUN;LOX;MAPK6;MYH10;NOG;ROBO1;STIM1;TCF21;TGFBR3
+Cell Death and Survival;Organismal Injury and Abnormalities,Cell death of epithelial cells,3.573488739,ADAR;CXCR4;HMOX1;JUN;NOG;RB1CC1;SIX1
+Cancer;Cardiovascular Disease;Neurological Disease;Organismal Injury and Abnormalities,Cerebral cavernous hemangioma,3.557520231,KRIT1;VCAN
+Cancer;Organismal Injury and Abnormalities,Frequency of tumor,3.549750892,DNMT3B;HMOX1;ITGA3;JUN;KRIT1;NOG;ROBO1;SFMBT2;STAG1;TGFBR3;VCAN
+Cancer;Organismal Injury and Abnormalities,Neoplasia of cells,3.548213564,CXCR4;DNMT3B;EBF1;ESRP1;GRHL2;HMOX1;ITGA3;NCOR2;ROBO1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cancer;Organismal Injury and Abnormalities,Metastasis of tumor cell lines,3.536107011,CXCR4;DNMT3B;ESRP1;HMOX1;ROR2;SIX1;SLIT2;STIM1;TGFBR3;VCAN
+Cell Death and Survival,Apoptosis,3.515700161,ADAR;CACNA2D2;CXCR4;DNMT3B;EBF1;HMOX1;JUN;LOX;MYH10;NCOA2;NOG;RB1CC1;SIX1;TCF21;TGFBR3;TMEM38B;TOP2B;VCAN
+Cardiovascular Disease;Organismal Injury and Abnormalities,Enlargement of heart,3.500312917,ADAR;HMOX1;JUN;MYH10;NCOA2;RB1CC1;TBX20;TGFBR3
+Cell Morphology;Cellular Assembly and Organization;Cellular Function and Maintenance,Formation of cellular protrusions,3.49757288,CEP290;ITGA3;JUN;KIF2A;LOX;MAPK6;MYH10;ROBO1;ROR2;SLIT2;TOP2B
+Cardiovascular System Development and Function;Tissue Morphology,Morphology of artery,3.474955193,KRIT1;LOX;MYH10
+Organismal Injury and Abnormalities,Abnormal abdomen morphology,3.4710833,EBF2;ITGA3;MAB21L2;NOG;SIX1;SLC12A5;TCF21
+Nervous System Development and Function,Regeneration of cranial nerve,3.460923901,CXCR4;JUN
+Organismal Injury and Abnormalities;Renal and Urological Disease,Urological disorder of renal glomerulus,3.460923901,CXCR4;GNE
+Cellular Assembly and Organization;Cellular Function and Maintenance,Organization of cytoskeleton,3.452225295,CEP290;CXCR4;ITGA3;JUN;KIF2A;LOX;MAPK6;MYCBP2;MYH10;ROBO1;ROR2;SLIT2;TOP2B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of mesencephalon,3.447331784,KIF2A;MYCBP2;MYH10
+Cardiovascular Disease;Hereditary Disorder;Organismal Injury and Abnormalities,Familial vascular disease,3.447331784,JUN;ROR2;TGFBR3
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of cerebrum,3.434152181,CXCR4;EBF1;KIF2A;MYCBP2;MYH10;ROBO1
+Organismal Development,Abnormal morphology of body wall,3.42365865,MAB21L2;NR6A1;ROR2;SLC12A5
+Cancer;Organismal Injury and Abnormalities,Formation of solid tumor,3.42136079,DNMT3B;HMOX1;ITGA3;JUN;KRIT1;NOG;ROBO1;SFMBT2;STAG1;TGFBR3;VCAN
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of blood vessel,3.400116928,CXCR4;HMOX1;ITGA3;JUN;KRIT1;LOX
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Morphology,Quantity of neuroblasts,3.374687549,NOG;RB1CC1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of myocardial compact zone,3.374687549,MYH10;RB1CC1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of internal capsule,3.374687549,EBF1;MYCBP2
+Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Respiratory System Development and Function;Tissue Development,Morphogenesis of lung,3.37161107,GRHL2;NOG;TCF21
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of thin ventricular wall,3.346787486,MYH10;NCOR2;RB1CC1
+Cellular Assembly and Organization;Cellular Function and Maintenance,Microtubule dynamics,3.314258261,CEP290;CXCR4;ITGA3;JUN;KIF2A;LOX;MAPK6;MYH10;ROBO1;ROR2;SLIT2;TOP2B
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of mesencephalic tegmentum,3.295849483,KIF2A;MYH10
+Cardiovascular System Development and Function;Cellular Development;Cellular Growth and Proliferation;Organismal Development,Angiogenesis of tumor cell lines,3.295849483,LOX;SIX1
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of embryonic tissue,3.290730039,CXCR4;ESRP1;ITGA3;MAB21L2;NR6A1;ROR2;SLIT2;TBX20;TOP2B
+Cancer;Organismal Injury and Abnormalities,Benign head and neck neoplasm,3.280668713,HMOX1;KRIT1;NOG;VCAN
+Behavior;Digestive System Development and Function;Nutritional Disease;Organismal Injury and Abnormalities,Feeding disorder,3.280668713,CACNA2D2;KIF2A;LOX;MYH10
+Organismal Injury and Abnormalities,Bleeding,3.263603498,ADAR;CXCR4;DNMT3B;KRIT1;LOX;RB1CC1;SIX1
+Developmental Disorder;Organismal Injury and Abnormalities,Congenital malformation of genitourinary system,3.251811973,EBF2;ITGA3;NOG;SIX1;TCF21
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Limb development,3.251037139,EBF1;GRHL2;ITGA3;NOG;PKDCC;ROR2
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of cerebral ventricles,3.232102384,ITGA3;KIF2A;MYCBP2;MYH10
+Cell Death and Survival;Organismal Injury and Abnormalities,Apoptosis of epithelial cells,3.226213555,ADAR;CXCR4;HMOX1;JUN;NOG;RB1CC1
+Nervous System Development and Function;Organ Morphology;Organismal Development,Morphology of telencephalon,3.209714836,EBF1;MYCBP2;ROBO1
+Cancer;Organismal Injury and Abnormalities,Incidence of tumor,3.163043263,DNMT3B;HMOX1;ITGA3;JUN;KRIT1;NOG;ROBO1;SFMBT2;STAG1;TGFBR3;VCAN
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of pulmonary valve,3.158015195,ROBO1;SLIT2
+Cellular Development;Connective Tissue Development and Function;Embryonic Development,Adipogenesis of embryonic cell lines,3.158015195,EBF1;NCOR2
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of urinary system,3.148130399,GNE;HMOX1;ITGA3;SIX1;SLIT2;TCF21
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of muscle,3.136082623,CXCR4;LOX;MYCBP2;MYH10;RB1CC1;TGFBR3;TMEM38B
+Cellular Development;Tissue Development,Differentiation of neural cells,3.133712661,CXCR4;EBF1;EBF2;NCOR2;NOG;SIX1;TBX20;VCAN
+Embryonic Development;Organismal Development,Development of abdomen,3.123782159,ADAR;CXCR4;JUN;NOG;RB1CC1;SIX1;SLIT2;TCF21;TGFBR3
+Developmental Disorder;Organismal Injury and Abnormalities,Growth failure or short stature,3.102922997,ADAR;AFF4;CACNA2D2;EBF2;ITGA3;MAPK6;ROR2;SIX1;STIM1
+Cellular Compromise;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders;Tissue Morphology,Disorganization of muscle cells,3.096367484,HMOX1;SIX1
+Digestive System Development and Function;Embryonic Development;Organismal Development,Development of digestive system,3.093126465,ADAR;JUN;PKDCC;RB1CC1;SIX1;TCF21;TGFBR3
+Skeletal and Muscular System Development and Function,Function of smooth muscle,3.086716098,HMOX1;ITGA3;NCOA2
+Digestive System Development and Function;Embryonic Development;Hepatic System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of liver,3.083546051,ADAR;JUN;RB1CC1;TGFBR3
+Embryonic Development;Organismal Development;Tissue Development;Tissue Morphology,Closure of neural tube,3.061980903,GRHL2;ITGA3;NOG;NR6A1
+Cardiovascular Disease;Developmental Disorder;Hereditary Disorder;Organismal Injury and Abnormalities,Transposition of great vessels,3.039529222,ROR2;TGFBR3
+Organismal Development,Size of body,3.018181393,CACNA2D2;CEP290;CXCR4;EBF1;EBF2;HMOX1;MAF;NCOA2;PKDCC;STIM1;TOP2B
+Cellular Development,Differentiation of eye cells,3.010995384,EBF1;EBF2;MAF
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Formation of pulmonary alveolus,2.991399828,PKDCC;TCF21;TMEM38B
+Cancer;Organismal Injury and Abnormalities,Benign solid tumor,2.950781977,DNMT3B;HMOX1;KRIT1;NOG;SIX1;VCAN
+Skeletal and Muscular System Development and Function,Function of muscle,2.946921557,HMOX1;ITGA3;MYH10;NCOA2;SIX1;TMEM38B
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of small kidney,2.93930216,ITGA3;SIX1;TCF21
+Embryonic Development;Hematological System Development and Function;Hematopoiesis;Tissue Morphology,Quantity of multipotential hemopoietic progenitor cells,2.935542011,CXCR4;EBF1
+Cellular Movement,Chemorepulsion,2.935542011,CXCR4;SLIT2
+Neurological Disease;Organismal Injury and Abnormalities,Abnormality of cerebellar vermis,2.935542011,CACNA2D2;CEP290
+Respiratory System Development and Function,Respiration of mice,2.924453039,AFF4;SLC12A5;TOP2B
+Cell-To-Cell Signaling and Interaction;Inflammatory Response,Immune response of tumor cell lines,2.924453039,HMOX1;KIF2A;NCOA2
+Developmental Disorder;Hereditary Disorder;Organismal Injury and Abnormalities,Familial midline defect,2.906578315,JUN;ROR2;TGFBR3
+Endocrine System Disorders;Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of epididymis,2.906578315,AFF4;EBF2;NCOA2
+Cardiovascular Disease;Developmental Disorder;Organismal Injury and Abnormalities,Conotruncal heart malformations,2.88941029,JUN;ROR2;TGFBR3
+Developmental Disorder;Organismal Injury and Abnormalities;Reproductive System Disease,Hypoplasia of genital organ,2.88941029,EBF2;NOG;TCF21
+Cardiovascular System Development and Function,Trabeculation of heart,2.88941029,TBX20;TGFBR3
+Connective Tissue Development and Function;Nervous System Development and Function;Skeletal and Muscular System Development and Function,Bone mineral density of vertebral column,2.88941029,NCOA2;NOG
+Organismal Development,Growth of organism,2.886056648,ADAR;CACNA2D2;GRHL2;NCOR2;NOG;PKDCC;RB1CC1;SLC12A5;STIM1;TBX20
+Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Respiratory System Development and Function;Tissue Development,Morphology of lung,2.872895202,LOX;MAPK6;ROBO1
+Cell Death and Survival;Cellular Assembly and Organization;Cellular Development;Nervous System Development and Function;Tissue Development;Tissue Morphology,Regeneration of axons,2.8569852,CXCR4;JUN;NOG
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of artery,2.853871964,HMOX1;JUN;KRIT1;LOX
+Cardiovascular Disease;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of vascular lesion,2.841637508,KRIT1;LOX
+Cancer;Immunological Disease;Organismal Injury and Abnormalities,Secondary neoplasm of lymph node,2.841637508,ROBO1;SLIT2
+Cellular Movement;Reproductive System Development and Function,Migration of breast cell lines,2.841637508,MYH10;TGFBR3
+Cancer;Organismal Injury and Abnormalities,Extracranial solid tumor,2.838631998,CXCR4;DNMT3B;HMOX1;ITGA3;JUN;ROBO1;ROR2;SFMBT2;SIX1;STAG1;TGFBR3;TOP2B;VCAN
+Cellular Movement;Immune Cell Trafficking,Leukocyte migration,2.829738285,CXCR4;HMOX1;JUN;LOX;NCOA2;NOG;RB1CC1;ROR2;SLIT2;STIM1;VCAN
+Cellular Growth and Proliferation;Tissue Development,Proliferation of epithelial cells,2.826813732,CXCR4;ESRP1;ITGA3;JUN;NOG;SIX1;TGFBR3
+Cardiovascular Disease;Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia of heart,2.823908741,MYH10;TBX20;TGFBR3
+Embryonic Development;Organ Development;Organismal Development;Renal and Urological System Development and Function;Tissue Development,Development of metanephric bud,2.823908741,NOG;SIX1;TCF21
+Organismal Injury and Abnormalities;Tissue Morphology,Quantity of lesion,2.823908741,CXCR4;DNMT3B;JUN;KRIT1;LOX;TOP2B
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Development of axial skeleton,2.809668302,JUN;ROR2;SIX1
+Cellular Development;Nervous System Development and Function;Tissue Development;Visual System Development and Function,Differentiation of amacrine cells,2.801342913,EBF1;EBF2
+Cardiovascular Disease;Developmental Disorder;Hereditary Disorder;Organismal Injury and Abnormalities,Familial congenital heart disease,2.779891912,JUN;ROR2;TGFBR3
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Mineralization of bone,2.754487332,EBF1;LOX;PKDCC;TMEM38B
+Developmental Disorder;Organismal Injury and Abnormalities;Organismal Survival,Death of embryo,2.749579998,ADAR;CXCR4;DNMT3B;KRIT1;MAF;MYO18A;NR6A1;STAG1;TGFBR3
+Organismal Injury and Abnormalities,Benign lesion,2.73754891,DNMT3B;HMOX1;KRIT1;NOG;SIX1;STIM1;VCAN
+Connective Tissue Development and Function,Adipogenesis,2.73754891,EBF1;EBF2;NCOR2;NOG
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Development of digit,2.735182177,GRHL2;ITGA3;ROR2
+Cancer;Organismal Injury and Abnormalities,Extrapulmonary secondary neoplasm,2.735182177,CXCR4;ROBO1;SLIT2
+Behavior;Digestive System Development and Function,Suckling,2.735182177,KIF2A;LOX;MYH10
+Organismal Injury and Abnormalities,Organ Degeneration,2.732828272,CACNA2D2;CEP290;HMOX1;KIF2A;LOX;NCOA2;RB1CC1
+Gene Expression,Transactivation of RNA,2.728158393,JUN;NCOA2;NCOR2;NR6A1
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of aortic valve,2.721246399,ROBO1;SLIT2
+Cancer;Organismal Injury and Abnormalities,Metastasis of kidney cancer cell lines,2.721246399,CXCR4;SIX1
+Cell Morphology,Abnormal morphology of plasma membrane,2.71219827,HMOX1;KRIT1;MYCBP2;SLC12A5
+Hematological System Development and Function;Hematopoiesis;Humoral Immune Response;Lymphoid Tissue Structure and Development;Tissue Morphology,Quantity of pro-B lymphocytes,2.705533774,CXCR4;EBF1;NCOR2
+Cell Morphology;Connective Tissue Development and Function;Tissue Morphology,Size of adipocytes,2.70333481,AFF4;NCOA2;NCOR2;STIM1
+Cell Morphology;Nervous System Development and Function,Innervation,2.70333481,MYCBP2;NOG;SLIT2;TOP2B
+Cellular Movement,Invasion of breast cell lines,2.684029655,MYH10;TGFBR3
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Development of nose,2.684029655,EBF2;SIX1
+Nervous System Development and Function;Organ Morphology;Organismal Development,Size of corpus callosum,2.684029655,MYCBP2;ROBO1
+Developmental Disorder;Organismal Injury and Abnormalities,Midline defect,2.681936665,DNMT3B;ESRP1;JUN;ROR2;TGFBR3
+Cell Morphology;Nervous System Development and Function,Innervation of cells,2.651695137,NOG;SLIT2;TOP2B
+Cell Death and Survival;Organismal Injury and Abnormalities,Necrosis,2.649751982,ADAR;CACNA2D2;CXCR4;DNMT3B;EBF1;HMOX1;JUN;KIF2A;MYH10;NOG;RB1CC1;SIX1;SLIT2;TCF21;TOP2B;VCAN
+Cellular Movement;Hair and Skin Development and Function,Migration of epithelial cell lines,2.647817482,MYH10;TGFBR3
+Cardiovascular System Development and Function;Tissue Morphology,Morphology of aorta,2.647817482,LOX;MYH10
+Cellular Movement,Invasion of epithelial cell lines,2.647817482,MYH10;TGFBR3
+Cell Death and Survival;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Cell death of hepatocytes,2.645891561,ADAR;HMOX1;JUN;RB1CC1
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of adipocytes,2.63638802,AFF4;EBF1;EBF2;NCOR2;SIX1
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormality of the upper limb,2.625251654,PKDCC;ROR2;TGFBR3
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Congenital malformation of face,2.621602099,DNMT3B;ESRP1;NOG;ROR2
+Cardiovascular System Development and Function;Tissue Morphology,Diameter of blood vessel,2.614393726,KRIT1;LOX
+Auditory Disease;Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of malleus,2.614393726,ROR2;SIX1
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of white adipocytes,2.614393726,EBF2;NCOR2
+Organ Morphology;Reproductive System Development and Function;Tissue Morphology,Quantity of primordial germ cells,2.614393726,CXCR4;ROR2
+Developmental Disorder;Organismal Injury and Abnormalities,Growth failure,2.609064893,ADAR;AFF4;CACNA2D2;EBF2;ITGA3;MAPK6;SIX1;STIM1
+Embryonic Development,Quantity of embryo,2.598599459,CXCR4;EBF1;NOG;RB1CC1
+Cell Morphology;Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of neurons,2.595166283,EBF2;KIF2A;MYCBP2;MYH10;ROBO1;ROR2;SLC12A5;VCAN
+Cell-To-Cell Signaling and Interaction,Interaction of lymphoma cell lines,2.581698709,JUN;VCAN
+Connective Tissue Development and Function;Nervous System Development and Function;Skeletal and Muscular System Development and Function,Curvature of vertebral column,2.581698709,NR6A1;TOP2B
+Embryonic Development;Organismal Development;Tissue Development,Formation of endoderm,2.581698709,MYH10;NOG
+Cancer;Organismal Injury and Abnormalities,Sarcoma,2.559090918,HMOX1;JUN;SFMBT2;STAG1
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Growth of neurites,2.552841969,CXCR4;KIF2A;MYH10;NOG;ROBO1
+Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities,Omphalocele,2.549750892,MAB21L2;SLC12A5
+Cardiovascular System Development and Function;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development;Visual System Development and Function,Angiogenesis of retina,2.549750892,ROBO1;SLIT2
+Cell Morphology;Nervous System Development and Function;Tissue Morphology,Size of basal dendrites,2.549750892,ITGA3
+Developmental Disorder;Organismal Injury and Abnormalities,Lack of hindgut,2.549750892,NR6A1
+Cellular Function and Maintenance,Maintenance of central memory cytotoxic T cells,2.549750892,CXCR4
+Cancer;Cellular Development;Cellular Growth and Proliferation;Organismal Injury and Abnormalities;Tissue Morphology;Tumor Morphology,Quantity of breast cancer stem cells,2.549750892,RB1CC1
+Molecular Transport,Extrusion of chloride,2.549750892,SLC12A5
+Cancer;Cellular Movement;Organismal Injury and Abnormalities,Invasion of neuroepithelial cells,2.549750892,MYH10
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Vasculogenesis of coronary vessel,2.549750892,TGFBR3
+Cell-To-Cell Signaling and Interaction;Cellular Assembly and Organization;Nervous System Development and Function;Tissue Morphology,Density of collateral synapses,2.549750892,ITGA3
+Connective Tissue Disorders;Hematological Disease;Organismal Injury and Abnormalities;Tissue Morphology,Severe erythropenia,2.549750892,MAF
+Cellular Development;Tissue Development;Visual System Development and Function,Differentiation of horizontal cells,2.549750892,EBF1
+Hematological Disease;Immunological Disease;Organismal Injury and Abnormalities,Eosinophilia of interstitial tissue,2.549750892,CXCR4
+Cellular Function and Maintenance;Cellular Movement;Hematological System Development and Function;Hematopoiesis;Immune Cell Trafficking;Inflammatory Response;Lymphoid Tissue Structure and Development,Localization of pro-T lymphocytes,2.549750892,CXCR4
+Cellular Assembly and Organization;Cellular Development,Differentiation of cell membrane leading edge,2.549750892,JUN
+Cellular Development;Cellular Growth and Proliferation;Endocrine System Development and Function;Organ Development;Tissue Development,Proliferation of pancreatic duct cells,2.549750892,CXCR4
+Cellular Development;Connective Tissue Development and Function,Initiation of differentiation of fibroblast cell lines,2.549750892,EBF1
+Connective Tissue Development and Function;Skeletal and Muscular System Development and Function;Tissue Morphology,Quantity of colony forming unit osteoblasts,2.549750892,NOG
+Cell Morphology;Cellular Assembly and Organization;Cellular Function and Maintenance,Extension of axon-like process,2.549750892,SLIT2
+Cell Morphology;Nervous System Development and Function;Tissue Morphology,Size of apical processes,2.549750892,ITGA3
+Connective Tissue Disorders;Developmental Disorder;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Hypoplasia of ligament,2.549750892,JUN
+Cellular Assembly and Organization;Cellular Function and Maintenance;Molecular Transport,Exocytosis of plasma membrane,2.549750892,MYH10
+Auditory and Vestibular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of endolymphatic duct,2.549750892,SIX1
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Initiation of differentiation of adipocytes,2.549750892,EBF1
+Hematological System Development and Function;Lymphoid Tissue Structure and Development;Tissue Development;Tissue Morphology,Expansion of T-cell zone,2.549750892,CXCR4
+Developmental Disorder;Organismal Injury and Abnormalities,Lack of cortical subplate,2.549750892,TOP2B
+Endocrine System Disorders;Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of abnormally sized ovary,2.549750892,EBF2
+Cellular Function and Maintenance;Cellular Movement;Nervous System Development and Function,Localization of cortical interneurons,2.549750892,CXCR4
+Cell-To-Cell Signaling and Interaction;Hematological System Development and Function;Inflammatory Response;Organismal Functions,Preactivation of blood platelets,2.549750892,STIM1
+Cell Death and Survival;Organismal Injury and Abnormalities,Cell death of otic epithelial cells,2.549750892,SIX1
+Organismal Injury and Abnormalities;Respiratory Disease,Epistaxis,2.549750892,SIX1
+Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Disintegration of liver,2.549750892,ADAR
+Cardiovascular Disease;Organismal Injury and Abnormalities;Respiratory Disease,Hypertension of lung,2.549750892,HMOX1
+Organismal Injury and Abnormalities;Renal and Urological Disease,Glomerulosclerotic injury,2.549750892,CXCR4
+Cardiovascular System Development and Function;Organismal Development;Tissue Morphology,Length of endothelial tube,2.549750892,CXCR4
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Hematopoiesis of myeloid progenitor cells,2.549750892,ADAR
+Cardiovascular System Development and Function,Neurovascular coupling,2.549750892,HMOX1
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of reactive astrocytes,2.549750892,VCAN
+Cardiovascular System Development and Function;Tissue Morphology,Diameter of dorsal aorta,2.549750892,KRIT1
+Hematological Disease;Lipid Metabolism;Metabolic Disease;Organismal Injury and Abnormalities;Small Molecule Biochemistry,Hypotriglyceridemia,2.549750892,EBF1
+Cancer;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Onset of tumorigenesis of liver tumor,2.549750892,STAG1
+Cancer;Organismal Injury and Abnormalities,Onset of tumorigenesis of fibrosarcoma,2.549750892,STAG1
+Cancer;Organismal Injury and Abnormalities;Respiratory Disease,Onset of tumorigenesis of lung tumor,2.549750892,STAG1
+Cancer;Hematological Disease;Organismal Injury and Abnormalities,Onset of tumorigenesis of hematological system tumor,2.549750892,STAG1
+Cardiovascular System Development and Function;Tissue Morphology,Diameter of blood vessel lumen,2.549750892,LOX
+Cellular Response to Therapeutics;Endocrine System Development and Function,Insulin sensitivity of adipocytes,2.549750892,NCOR2
+Cell-To-Cell Signaling and Interaction;Cellular Growth and Proliferation;Hematological System Development and Function,Stimulation of CD8+ T lymphocyte,2.549750892,HMOX1
+Cancer;Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Hyperplasia of chondrocytes,2.549750892,NOG
+Cell Morphology;Hematological System Development and Function,Delay in initiation of conversion of inflammatory macrophages,2.549750892,HMOX1
+Cell Morphology;Hematological System Development and Function,Delay in initiation of conversion of M2 macrophages,2.549750892,HMOX1
+Auditory and Vestibular System Development and Function;Organ Morphology;Organismal Development,Size of endolymphatic sac,2.549750892,SIX1
+Neurological Disease;Organismal Injury and Abnormalities,Delay in seizures,2.549750892,SLC12A5
+Cell Morphology,Contractility of mammary epithelial cells,2.549750892,ROBO1
+Cellular Movement;Nervous System Development and Function,Migration by dopaminergic neurons,2.549750892,EBF1
+Cardiovascular System Development and Function;Organismal Development;Tissue Morphology,Area of endothelial tube,2.549750892,CXCR4
+Cellular Assembly and Organization;Cellular Growth and Proliferation;Nervous System Development and Function,Cytostasis of neurites,2.549750892,MYH10
+Immunological Disease;Organismal Injury and Abnormalities,Functional hyposplenism,2.549750892,HMOX1
+Cellular Assembly and Organization;Cellular Function and Maintenance,Stabilization of lamellipodia,2.549750892,MYH10
+Cellular Assembly and Organization;Cellular Function and Maintenance,Formation of hyaluronan cable-like structure,2.549750892,VCAN
+Connective Tissue Development and Function;Tissue Development,Formation of subcutaneous fat,2.549750892,AFF4
+Developmental Disorder;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Hypotrophy of liver,2.549750892,DNMT3B
+Endocrine System Development and Function,Formation of neuroendocrine system,2.549750892,EBF2
+Cell Cycle,Mitosis of mammary epithelial cells,2.549750892,JUN
+Organismal Injury and Abnormalities;Renal and Urological Disease,Hematuria of renal glomerulus,2.549750892,GNE
+Cardiovascular Disease;Organismal Injury and Abnormalities,Enlargement of dorsal aorta,2.549750892,KRIT1
+Cell-To-Cell Signaling and Interaction;Nervous System Development and Function,Conduction of motor neurons,2.549750892,EBF2
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development;Tissue Morphology,Structure of trabecular bone,2.549750892,NOG
+Immunological Disease;Organismal Injury and Abnormalities,Fibrosis of red pulp,2.549750892,HMOX1
+Cardiovascular System Development and Function;Cell Cycle;Skeletal and Muscular System Development and Function,Exit from cell cycle progression of cardiomyocytes,2.549750892,NOG
+Cancer;Organismal Injury and Abnormalities;Reproductive System Disease,Initiation of tumorigenesis of breast cancer cell lines,2.549750892,GRHL2
+Ophthalmic Disease;Organismal Injury and Abnormalities,Early-onset retinal degeneration,2.549750892,CEP290
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of nares,2.549750892,SIX1
+Auditory and Vestibular System Development and Function;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Proliferation of otic epithelial cells,2.549750892,SIX1
+Neurological Disease;Organismal Injury and Abnormalities,Bleeding of dorsal root ganglion,2.549750892,DNMT3B
+Cellular Development;Tissue Development,Differentiation of basal stem cells,2.549750892,GRHL2
+Cell Death and Survival;Embryonic Development,Apoptosis of splenic primordium,2.549750892,TCF21
+Cellular Movement;Reproductive System Development and Function,Transmigration of breast cell lines,2.549750892,MYH10
+Cell-To-Cell Signaling and Interaction;Nervous System Development and Function,Adhesion of cortical neurons,2.549750892,ITGA3
+Organismal Injury and Abnormalities,Hypertrophy of intestinal villus,2.549750892,SLIT2
+Cellular Function and Maintenance,Maintenance of CD8 positive memory T lymphocytes,2.549750892,CXCR4
+Cellular Movement;Nervous System Development and Function,Positioning of spiral ganglion cells,2.549750892,SLIT2
+Cellular Development;Hematological System Development and Function;Lymphoid Tissue Structure and Development,Maturation of bone marrow-derived immature dendritic cells,2.549750892,HMOX1
+Cellular Assembly and Organization;Cellular Function and Maintenance,Penetration of microtubules,2.549750892,MYH10
+Cell-To-Cell Signaling and Interaction;Cellular Compromise,Oxidative stress response of melanoma cell lines,2.549750892,HMOX1
+Cellular Assembly and Organization;Nervous System Development and Function,Complexity of basal dendrites,2.549750892,ITGA3
+Cellular Function and Maintenance;Cellular Movement;Hematological System Development and Function;Hematopoiesis;Humoral Immune Response;Immune Cell Trafficking;Inflammatory Response;Lymphoid Tissue Structure and Development,Localization of pre-B lymphocytes,2.549750892,CXCR4
+Organ Morphology;Respiratory System Development and Function;Tissue Morphology,Quantity of lung tissue,2.549750892,HMOX1
+Embryonic Development;Organismal Development;Tissue Development,Formation of marginal stream,2.549750892,CXCR4
+Cardiovascular System Development and Function;Cell Morphology;Organismal Development;Tissue Morphology,Morphology of Tip cells,2.549750892,CXCR4
+Cell Death and Survival;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Apoptosis of hepatoblasts,2.549750892,JUN
+Cell-To-Cell Signaling and Interaction,Desensitization of dorsal root ganglion cells,2.549750892,MYCBP2
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of diencephalon,2.536107011,EBF2;MYCBP2;MYH10
+Cell-To-Cell Signaling and Interaction,Interaction of tumor cell lines,2.524328812,ITGA3;JUN;VCAN
+Cell-To-Cell Signaling and Interaction;Connective Tissue Development and Function,Adhesion of fibroblasts,2.519993057,TGFBR3;VCAN
+Cardiovascular System Development and Function;Organ Morphology;Organismal Development,Morphology of heart,2.498940738,HMOX1;MAPK6;MYH10;NOG;TCF21
+Cancer;Organismal Injury and Abnormalities,Development of benign tumor,2.498940738,DNMT3B;HMOX1;KRIT1;NOG;VCAN
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of kidney,2.498940738,GNE;HMOX1;ITGA3;SIX1;TCF21
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of heart ventricle,2.493494968,CXCR4;HMOX1;MYH10;NCOR2;RB1CC1
+Cellular Development;Respiratory System Development and Function;Tissue Development,Differentiation of pneumocytes,2.490797478,MAPK6;NCOR2
+Cancer;Organismal Injury and Abnormalities,Malignant solid tumor,2.484126156,CXCR4;DNMT3B;HMOX1;JUN;NCOR2;ROBO1;ROR2;SFMBT2;STAG1;TGFBR3;TOP2B;VCAN
+Cellular Development;Connective Tissue Development and Function;Skeletal and Muscular System Development and Function;Tissue Development,Differentiation of chondrocytes,2.477555766,MAF;PKDCC;ROR2
+Cancer;Organismal Injury and Abnormalities,Tumorigenesis of epithelial neoplasm,2.473660723,DNMT3B;HMOX1;JUN;NOG;ROBO1;TGFBR3;VCAN
+Tissue Morphology,Quantity of stem cells,2.472370099,CXCR4;EBF1;NOG;SLIT2
+Cancer;Organismal Injury and Abnormalities,Epithelial neoplasm,2.4710833,CXCR4;DNMT3B;HMOX1;JUN;NOG;ROBO1;SIX1;TGFBR3;VCAN
+Embryonic Development;Organismal Development;Tissue Development,Development of somites,2.465973894,NOG;NR6A1;ROR2
+Cancer;Organismal Injury and Abnormalities,Formation of epithelial neoplasm,2.455931956,DNMT3B;HMOX1;JUN;NOG;ROBO1;TGFBR3;VCAN
+Digestive System Development and Function;Embryonic Development;Organismal Development,Development of palate,2.431798276,PKDCC;TCF21;TGFBR3
+Cardiovascular Disease;Neurological Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Cardiomyopathy,2.42945706,ADAR;CXCR4;HMOX1;MYH10;RB1CC1;TBX20;TGFBR3
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphology of bone,2.417936637,DNMT3B;EBF1;NCOA2;NOG;PKDCC;ROR2
+Cell Morphology,Shape change of neurons,2.412289035,ITGA3;KIF2A;MAPK6;ROBO1;ROR2
+Developmental Disorder;Organismal Injury and Abnormalities,Truncation of body,2.408935393,NR6A1;ROR2
+Cell-To-Cell Signaling and Interaction;Cellular Compromise,Oxidative stress response of cells,2.408935393,HMOX1;STIM1
+Organismal Injury and Abnormalities,Soft tissue lesion,2.377785977,HMOX1;KRIT1;SFMBT2;STIM1;VCAN
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Cell movement of antigen presenting cells,2.348721986,CXCR4;HMOX1;LOX;NOG;RB1CC1;SLIT2
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Alveologenesis,2.335358024,NCOA2;TMEM38B
+Organ Morphology;Reproductive System Development and Function;Tissue Morphology,Quantity of germ cells,2.324221658,CXCR4;JUN;ROR2;TGFBR3
+Embryonic Development;Organ Development;Organismal Development;Renal and Urological System Development and Function;Tissue Development,Formation of renal glomerulus,2.311580178,NOG;TCF21
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Myogenesis of myotube,2.311580178,NCOA2;STIM1
+Organismal Injury and Abnormalities,Edema,2.301899454,CXCR4;HMOX1;JUN;RB1CC1;ROR2
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Outgrowth of neurites,2.299296283,KIF2A;MYH10;NOG;ROBO1
+Cardiovascular System Development and Function;Organ Morphology;Skeletal and Muscular System Development and Function;Tissue Morphology,Quantity of cardiomyocytes,2.289036881,TGFBR3;TMEM38B
+Organismal Injury and Abnormalities;Respiratory Disease;Skeletal and Muscular Disorders,Abnormal morphology of diaphragm,2.289036881,LOX;MYCBP2
+Organismal Injury and Abnormalities,Hydrops fetalis,2.289036881,CXCR4;ROR2
+Cell Morphology;Cellular Function and Maintenance,Macroautophagy of cells,2.289036881,HMOX1;RB1CC1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of commissure,2.266802735,MYCBP2;ROBO1
+Embryonic Development;Organismal Development;Tissue Development,Development of mesenchyme,2.266802735,SIX1;TBX20
+Nervous System Development and Function,Remyelination,2.266802735,CXCR4;JUN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of subventricular zone,2.266802735,ROBO1;TOP2B
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of smooth muscle,2.266802735,LOX;STIM1
+Cancer;Organismal Injury and Abnormalities,Thoracic neoplasm,2.255707017,CXCR4;DNMT3B;JUN;ROBO1;ROR2;STAG1
+Cancer;Organismal Injury and Abnormalities,Extrahepatic metastasis,2.250263684,CXCR4;ROBO1;ROR2;SLIT2
+Cell Morphology,Contractility of dermal fibroblasts,2.249491605,VCAN
+Hematological Disease;Organismal Injury and Abnormalities,Leakage of plasma,2.249491605,HMOX1
+Cellular Movement;Immune Cell Trafficking,Invasion of B cell hybridoma cells,2.249491605,CXCR4
+Cancer;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Growth of rhabdomyosarcoma,2.249491605,HMOX1
+Connective Tissue Development and Function;Organismal Development;Tissue Development,Development of elastic fibers,2.249491605,LOX
+Developmental Disorder;Organismal Injury and Abnormalities,Lack of lenticular vesicle,2.249491605,MAB21L2
+Cellular Movement;Nervous System Development and Function,Positioning of cholinergic neurons,2.249491605,SLIT2
+Cell Signaling,Frizzled-2 signaling pathway,2.249491605,ROR2
+Cellular Movement;Nervous System Development and Function,Guidance of corticothalamic axons,2.249491605,ROBO1
+Skeletal and Muscular System Development and Function;Tissue Development,Accumulation of vascular smooth muscle cells,2.249491605,HMOX1
+Embryonic Development;Organismal Development;Tissue Development,Formation of mesonephric tubule,2.249491605,SIX1
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Cleft soft palate,2.249491605,ESRP1
+Infectious Diseases;Organismal Injury and Abnormalities,Methylation of Moloney murine leukemia virus,2.249491605,DNMT3B
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of brain septum,2.249491605,TBX20
+Cellular Movement;Hair and Skin Development and Function,Transmigration of epithelial cell lines,2.249491605,MYH10
+Developmental Disorder;Organismal Injury and Abnormalities;Respiratory Disease,Dysplasia of lung,2.249491605,ROR2
+Cell Morphology,Polarity of breast cell lines,2.249491605,TGFBR3
+Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia of genital tubercle,2.249491605,SIX1
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Myogenesis of embryo,2.249491605,SIX1
+Cardiovascular System Development and Function;Tissue Development,Proliferation of endothelial tissue,2.249491605,KRIT1
+Organismal Injury and Abnormalities;Respiratory Disease,Acute respiratory failure,2.249491605,MAPK6
+Cell Morphology,Polarity of epithelial cell lines,2.249491605,TGFBR3
+Nervous System Development and Function,Pathfinding of olfactory receptor neurons,2.249491605,ROBO1
+Tissue Morphology,Cleavage of glomerular basement membrane,2.249491605,GNE
+Cell Morphology;Skeletal and Muscular System Development and Function,Contractility of vascular smooth muscle cells,2.249491605,NCOA2
+Cell Cycle,Aneuploidy of liver cells,2.249491605,STAG1
+Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of smooth muscle tissue,2.249491605,STIM1
+Cellular Development,Dedifferentiation of chondrocytes,2.249491605,JUN
+Cellular Movement;Nervous System Development and Function,Guidance of corticofugal fibers,2.249491605,ROBO1
+Cell-To-Cell Signaling and Interaction,Adhesion of stomach cancer cell lines,2.249491605,ITGA3
+Developmental Disorder;Organismal Injury and Abnormalities,Agenesis of perineum,2.249491605,SIX1
+Cell Death and Survival;Endocrine System Disorders;Gastrointestinal Disease;Organismal Injury and Abnormalities,Apoptosis of pancreatic duct cells,2.249491605,CXCR4
+Cell-To-Cell Signaling and Interaction;Cellular Compromise,Oxidative stress response of macrophage cancer cell lines,2.249491605,HMOX1
+Cellular Development;Embryonic Development;Organismal Development;Tissue Development,Differentiation of pluripotent stem cell-derived mesodermal cells,2.249491605,JUN
+Gastrointestinal Disease;Organismal Injury and Abnormalities,Fibrosis of small intestine,2.249491605,JUN
+Cancer;Organismal Injury and Abnormalities,Outgrowth of adenoma,2.249491605,DNMT3B
+Free Radical Scavenging,Concentration of reactive oxygen species,2.249491605,HMOX1
+Organismal Injury and Abnormalities;Reproductive System Disease,Desquamation of germ cells,2.249491605,NCOA2
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Generation of medium spiny neurons,2.249491605,NOG
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Ossification by calvarial cells,2.249491605,EBF1
+Connective Tissue Development and Function;Tissue Development,Deposition of white adipose tissue,2.249491605,EBF1
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Ossification by bone marrow stromal cells,2.249491605,NCOA2
+Endocrine System Disorders;Organismal Injury and Abnormalities;Reproductive System Disease;Tissue Morphology,Onset of degeneration of seminiferous epithelium,2.249491605,NCOA2
+Cell Morphology;Nervous System Development and Function,Projection of olfactory receptor neurons,2.249491605,ROBO1
+Nervous System Development and Function;Organ Development,Hyperexcitation of hippocampus,2.249491605,SLC12A5
+Cell-To-Cell Signaling and Interaction;Cellular Assembly and Organization,Stabilization of collateral synapses,2.249491605,ITGA3
+Tissue Morphology,Quantity of elastin in blood vessel,2.249491605,LOX
+Cardiovascular System Development and Function,Hypertrabeculation of heart ventricle,2.249491605,TBX20
+Cancer;Organismal Injury and Abnormalities,Sunitinib resistance of subcutaneous tumor,2.249491605,SIX1
+Cellular Development;Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Maturation of alveolar type I cells,2.249491605,NCOR2
+Cell Morphology;Cell-To-Cell Signaling and Interaction,Loss of tight junctions,2.249491605,KRIT1
+Cardiovascular System Development and Function;Tissue Morphology,Morphology of aortic root,2.249491605,MYH10
+Cellular Movement;Embryonic Development,Migration of mesenchymal stromal cells,2.249491605,CXCR4
+Cellular Development,Differentiation of ciliated cells,2.249491605,GRHL2
+Cellular Movement,Invasion by boundary cap cells,2.249491605,CXCR4
+Cellular Movement;Nervous System Development and Function,Guidance of corticospinal axon,2.249491605,ROBO1
+Cellular Movement,Invasion of thyroid tumor cell lines,2.249491605,JUN
+DNA Replication; Recombination; and Repair;Gene Expression,Methylation of DNA fragment,2.249491605,DNMT3B
+Cellular Movement;Nervous System Development and Function,Guidance of corticocortical axons,2.249491605,ROBO1
+Cardiovascular System Development and Function;Organismal Development,Formation of pulmonary artery,2.249491605,JUN
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of central tendon,2.249491605,LOX
+Hematological System Development and Function;Hematopoiesis;Tissue Morphology,Quantity of polychromatic normoblast cells,2.249491605,MAF
+Cell Morphology;Cellular Assembly and Organization,Size of liposome,2.249491605,NCOA2
+Cancer;Hematological Disease;Immunological Disease;Organismal Injury and Abnormalities,Tumorigenesis of primary mediastinal large B-cell lymphoma,2.249491605,DNMT3B
+Cell-To-Cell Signaling and Interaction;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Aggregation of myoepithelial cells,2.249491605,SLIT2
+Cancer;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Growth of liver metastasis,2.249491605,CXCR4
+Cell Death and Survival;Nervous System Development and Function;Organismal Injury and Abnormalities,Survival of glutamatergic neuron,2.249491605,KIF2A
+Embryonic Development,Elongation of ectoderm,2.249491605,ROR2
+Infectious Diseases;Organismal Development;Organismal Injury and Abnormalities,Growth of mouse polyomavirus strain RA,2.249491605,ADAR
+Cellular Movement,Trafficking of hematopoietic stem cells,2.249491605,CXCR4
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Branching of sympathetic axons,2.249491605,ROR2
+Tissue Morphology,Thickness of fibrous cap,2.249491605,HMOX1
+Carbohydrate Metabolism;Molecular Transport;Small Molecule Biochemistry,Deposition of hyaluronic acid,2.249491605,VCAN
+Cardiovascular System Development and Function;Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of vascular smooth muscle cells,2.249491605,LOX
+Organ Morphology;Skeletal and Muscular System Development and Function;Tissue Morphology,Morphology of smooth muscle tissue,2.249491605,STIM1
+Cell-mediated Immune Response;Cellular Movement;Hematological System Development and Function;Hematopoiesis;Immune Cell Trafficking;Inflammatory Response;Lymphoid Tissue Structure and Development,Chemorepulsion of thymocytes,2.249491605,CXCR4
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphology of craniofacial skeleton,2.249491605,DNMT3B
+Neurological Disease;Organismal Injury and Abnormalities,Hypomyelination,2.245651664,EBF2;MAF
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of ulna,2.245651664,PKDCC;ROR2
+Developmental Disorder;Hereditary Disorder;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Familial congenital anomaly of limb,2.245651664,ITGA3;ROR2
+Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia of embryonic tissue,2.245651664,ESRP1;SIX1
+Developmental Disorder;Organismal Injury and Abnormalities;Renal and Urological Disease,Congenital anomalies of kidney and urinary tract,2.238824187,ITGA3;SIX1;TCF21
+Cancer;Cell Death and Survival;Organismal Injury and Abnormalities;Tumor Morphology,Apoptosis of tumor cells,2.238824187,JUN;TCF21;VCAN
+Cell Morphology;Cellular Assembly and Organization;Cellular Function and Maintenance;Nervous System Development and Function,Extension of neurites,2.229147988,MYH10;ROR2;SLIT2
+Cell-To-Cell Signaling and Interaction,Activation of connective tissue cells,2.220403509,CXCR4;EBF1;LOX
+Cell Death and Survival;Cellular Function and Maintenance,Self-renewal of cells,2.220403509,MAF;NCOA2;SIX1
+Developmental Disorder;Ophthalmic Disease;Organismal Injury and Abnormalities,Congenital anomaly of eye,2.220403509,DNMT3B;MAF;ROR2
+Cardiovascular Disease;Organismal Injury and Abnormalities,Formation of vascular lesion,2.211124884,HMOX1;KRIT1;LOX
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of radius,2.204119983,PKDCC;ROR2
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of diencephalon,2.204119983,MYH10;SLIT2
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of interalveolar septa,2.204119983,ROBO1;TMEM38B
+Cell-To-Cell Signaling and Interaction,Adhesion of epithelial cells,2.204119983,ITGA3;SLIT2
+Cancer;Gastrointestinal Disease;Organismal Injury and Abnormalities,Colorectal tumor,2.197226275,CXCR4;DNMT3B;JUN;VCAN
+Cellular Development;Connective Tissue Development and Function,Adipogenesis of cells,2.19314197,EBF1;NCOR2;NOG
+Cellular Development;Connective Tissue Development and Function;Skeletal and Muscular System Development and Function;Tissue Development,Differentiation of osteoblasts,2.191789027,ADAR;LOX;NOG;TGFBR3
+Cell Morphology;Nervous System Development and Function,Innervation of tissue,2.184422252,MYCBP2;SLIT2;TOP2B
+Hematological Disease;Immunological Disease;Organismal Injury and Abnormalities,Leukopenia,2.184422252,CXCR4;DNMT3B;EBF1
+Cellular Development;Tissue Development,Differentiation of central nervous system cells,2.175223538,NOG;TBX20;VCAN
+Cellular Development;Embryonic Development;Organismal Development,Differentiation of embryonic cells,2.174573882,JUN;NOG;SIX1;TCF21
+Organismal Injury and Abnormalities;Respiratory Disease,Lung lesion,2.173925197,CXCR4;HMOX1;JUN;LOX;ROBO1;ROR2;SLIT2;STAG1
+Cardiovascular System Development and Function;Cellular Function and Maintenance;Organ Development;Skeletal and Muscular System Development and Function;Tissue Development,Function of cardiomyocytes,2.164943898,MYH10;TMEM38B
+Cell Death and Survival;Organismal Injury and Abnormalities,Cell death of fibroblasts,2.163043263,HMOX1;JUN;RB1CC1;TOP2B
+Cellular Development;Embryonic Development;Organismal Development;Tissue Development,Differentiation of embryonic tissue,2.163043263,JUN;NOG;SIX1;TCF21
+Cancer;Gastrointestinal Disease;Organismal Injury and Abnormalities;Tumor Morphology,Size of digestive organ tumor,2.145693958,CXCR4;JUN
+Cardiovascular System Development and Function;Organismal Development,Patterning of blood vessel,2.145693958,CXCR4;TBX20
+Developmental Disorder;Endocrine System Disorders;Hereditary Disorder;Organismal Injury and Abnormalities;Reproductive System Disease,Hypoplasia of gonad,2.145693958,EBF2;TCF21
+Cellular Development;Cellular Growth and Proliferation;Connective Tissue Development and Function,Development of fibroblast cell lines,2.140861703,JUN;LOX;NOG
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Limb defect,2.135488919,ITGA3;PKDCC;ROR2;TGFBR3
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Cell movement of leukocytes,2.134896025,CXCR4;HMOX1;JUN;LOX;NCOA2;NOG;RB1CC1;SLIT2;STIM1
+Cell Morphology,Abnormal morphology of stem cells,2.127261173,ADAR;SLIT2
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of bone cells,2.119758224,ADAR;JUN;LOX;NOG;TGFBR3
+Metabolic Disease;Neurological Disease;Organismal Injury and Abnormalities;Psychological Disorders,Alzheimer disease,2.115204636,HMOX1;ROBO1;STIM1
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Cell movement of phagocytes,2.11407366,CXCR4;HMOX1;LOX;NOG;RB1CC1;SLIT2;STIM1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of brainstem,2.109020403,KIF2A;MYH10
+Organismal Survival,Survival of organism,2.106238238,CXCR4;DNMT3B;GNE;HMOX1;ITGA3;NCOA2;NCOR2;NOG;RB1CC1
+Cancer;Organismal Injury and Abnormalities,Development of malignant tumor,2.105683937,DNMT3B;JUN;ROBO1;SFMBT2;STAG1;TGFBR3;VCAN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of hippocampus,2.099086932,CXCR4;KIF2A;MYCBP2
+Cardiovascular Disease;Organismal Injury and Abnormalities,Hypertrophy of heart,2.095284455,HMOX1;JUN;MYH10;NCOA2;TGFBR3
+Organismal Injury and Abnormalities,Hypertrophy,2.094743951,HMOX1;JUN;MYH10;NCOA2;SLIT2;TGFBR3
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of skull,2.092051478,MYH10;PKDCC;ROR2;SIX1
+Organ Morphology;Renal and Urological System Development and Function,Quantity of renal glomerulus,2.091514981,CXCR4;ITGA3
+Organismal Injury and Abnormalities;Respiratory Disease,Dyspnea,2.08249449,ROR2;TCF21;TMEM38B
+Cancer;Organismal Injury and Abnormalities,Development of sarcoma,2.074687909,JUN;SFMBT2;STAG1
+Nervous System Development and Function,Morphogenesis of facial nerve,2.074172425,SIX1
+Cellular Movement;Nervous System Development and Function,Migration of facial branchiomotor neurons,2.074172425,EBF1
+Embryonic Development;Organ Development;Organismal Development;Reproductive System Development and Function;Tissue Development,Alveologenesis of mammary gland,2.074172425,NCOA2
+Cellular Compromise;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders;Tissue Morphology,Disarray of myofibrils,2.074172425,HMOX1
+Cell Morphology;Neurological Disease;Organismal Injury and Abnormalities,Lack of bipolar cells in retina,2.074172425,MYH10
+Neurological Disease;Organismal Injury and Abnormalities,Seizures of hippocampus,2.074172425,SLC12A5
+Cell Cycle;Gene Expression,Binding of glucocorticoid response element,2.074172425,NCOA2
+Cardiovascular System Development and Function;Embryonic Development;Organismal Development;Tissue Morphology,Morphology of outflow tract,2.074172425,MYH10
+Cancer;Organismal Injury and Abnormalities;Reproductive System Disease;Respiratory Disease,Lung metastasis of prostatic tumor,2.074172425,CXCR4
+Cellular Development;Embryonic Development;Organismal Development;Tissue Development,Differentiation of metanephric mesenchymal cells,2.074172425,TCF21
+Nervous System Development and Function;Organ Morphology;Organismal Development,Size of hippocampal commissure,2.074172425,ROBO1
+Cell Cycle;Cellular Development;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development,Pre-TCR checkpoint,2.074172425,CXCR4
+Connective Tissue Disorders;Dermatological Diseases and Conditions;Organismal Injury and Abnormalities,Abnormal morphology of cutaneous elastic fiber,2.074172425,LOX
+Cell-To-Cell Signaling and Interaction,Calcium response of blood platelets,2.074172425,STIM1
+Organ Morphology;Tissue Development,Regeneration of pulmonary alveolus,2.074172425,CXCR4
+Cellular Compromise;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders;Tissue Morphology,Disorganization of myofiber,2.074172425,SIX1
+Cellular Development;Hematological System Development and Function;Hematopoiesis,Commitment of lymphohematopoietic progenitor cells,2.074172425,EBF1
+Cell Morphology;Cellular Movement;Hair and Skin Development and Function;Nervous System Development and Function,Innervation of Merkel cells,2.074172425,NOG
+Developmental Disorder;Organismal Injury and Abnormalities;Renal and Urological Disease,Urethral atresia,2.074172425,ITGA3
+Cell-To-Cell Signaling and Interaction;Nervous System Development and Function,Adhesion of radial glial cells,2.074172425,ITGA3
+Cellular Development,Differentiation of joint,2.074172425,JUN
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of optic chiasm,2.074172425,SLIT2
+Cancer;Cell Cycle;Organismal Injury and Abnormalities;Tumor Morphology,Mitosis of tumor cells,2.074172425,VCAN
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Chemotaxis of myeloid-derived suppressor cells,2.074172425,CXCR4
+Cell Morphology;Connective Tissue Development and Function;Tissue Morphology,Volume of adipocytes,2.074172425,NCOA2
+Cancer;Cell Death and Survival;Organismal Injury and Abnormalities;Tumor Morphology,Apoptosis of melanoma cells,2.074172425,JUN
+Cellular Movement;Hematological System Development and Function;Humoral Immune Response;Immune Cell Trafficking,Influx of B lymphocytes,2.074172425,STIM1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of habenula,2.074172425,MYCBP2
+Skeletal and Muscular System Development and Function,Formation of joint,2.074172425,JUN
+Nervous System Development and Function;Organ Morphology;Tissue Morphology,Quantity of medium spiny neurons,2.074172425,NOG
+Cardiovascular System Development and Function;Organ Development,Recovery of heart ventricle,2.074172425,HMOX1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Sepsis-induced cardiac injury,2.074172425,HMOX1
+Carbohydrate Metabolism;Small Molecule Biochemistry,Synthesis of N-acetylneuraminic acid,2.074172425,GNE
+Connective Tissue Development and Function,Adiposity of bone marrow,2.074172425,EBF1
+Cell-mediated Immune Response;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Generation of Tc17 cells,2.074172425,MAF
+Tissue Development,Regeneration of digit,2.074172425,NOG
+DNA Replication; Recombination; and Repair,Rearrangement of DNA,2.074172425,TOP2B
+Cell Death and Survival;Cellular Development;Cellular Function and Maintenance;Tissue Development,Self-renewal of Schwann cell precursors,2.074172425,MAF
+Cell Morphology;Skeletal and Muscular System Development and Function,Contraction of myoepithelial cells,2.074172425,ITGA3
+Cardiovascular Disease;Organismal Injury and Abnormalities,Stenosis of aorta,2.074172425,LOX
+Neurological Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Muscle spasticity,2.074172425,SLC12A5
+Cancer;Gastrointestinal Disease;Organismal Injury and Abnormalities,Hyperplasia of crypt cells,2.074172425,JUN
+Cellular Compromise,Permeability transition of cells,2.074172425,CXCR4
+Cellular Development,Differentiation of germ cell tumor cell lines,2.057000407,JUN;NOG
+Nervous System Development and Function;Organ Development,Function of brain,2.057000407,EBF2;SLC12A5
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphology of skull,2.057000407,DNMT3B;ROR2
+Cell Morphology;Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of podocytes,2.057000407,GNE;ITGA3
+Digestive System Development and Function;Organismal Development,Morphology of mouth,2.057000407,SIX1;TGFBR3
+Ophthalmic Disease;Organismal Injury and Abnormalities,Disease of retina,2.053056729,CEP290;HMOX1;ITGA3;LOX;MAB21L2;MYH10
+Cell Death and Survival;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Apoptosis of hepatocytes,2.051098239,ADAR;JUN;RB1CC1
+Cell-To-Cell Signaling and Interaction;Nervous System Development and Function,Adhesion of neuronal cells,2.040481623,CACNA2D2;ITGA3
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of pelvic girdle,2.040481623,PKDCC;ROR2
+Cell Death and Survival;Organismal Injury and Abnormalities,Apoptosis of connective tissue cells,2.040005162,JUN;NOG;RB1CC1;TOP2B
+Cancer;Organismal Injury and Abnormalities,Intrathoracic malignant tumor,2.036212173,CXCR4;DNMT3B;JUN;ROBO1;ROR2
+Cancer;Organismal Injury and Abnormalities,Non-central nervous system malignant neoplasm,2.033389013,CXCR4;DNMT3B;JUN;ROBO1;ROR2;SFMBT2;TGFBR3;TOP2B;VCAN
+Cellular Development;Cellular Growth and Proliferation;Hematological System Development and Function;Hematopoiesis;Tissue Development,Development of hematopoietic progenitor cells,2.024568191,ADAR;CXCR4;EBF1;LOX
+Cardiovascular System Development and Function;Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Generation of cardiomyocytes,2.024108864,JUN;MYH10
+Cardiovascular Disease;Organismal Injury and Abnormalities,Congestive heart failure,2.024108864,MYH10;RB1CC1
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of bone,2.01188716,EBF1;MYH10;PKDCC;ROR2;SIX1;TGFBR3
+Cellular Development,Differentiation of carcinoma cell lines,2.008330993,JUN;NOG
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Morphogenesis of limb,2.004803708,GRHL2;PKDCC;ROR2
+Cardiovascular Disease;Organismal Injury and Abnormalities,Failure of heart,2.004803708,ADAR;MYH10;RB1CC1
+Connective Tissue Development and Function;Tissue Morphology,Quantity of connective tissue,2.002613616,DNMT3B;EBF1;HMOX1;JUN;MAF;NCOA2;NOG
+Cell Morphology,Sprouting,2.002176919,CXCR4;ITGA3;KIF2A;MAPK6;ROR2
+Cardiovascular Disease;Cell Morphology;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of cardiomyocytes,1.995678626,MYH10;TGFBR3;TMEM38B
+Embryonic Development;Organismal Development;Tissue Morphology,Size of embryo,1.995678626,DNMT3B;NOG;NR6A1;ROR2;TOP2B
+Connective Tissue Development and Function;Skeletal and Muscular System Development and Function,Bone mineral density of femur,1.991399828,NCOA2;NOG
+Cancer;Organismal Injury and Abnormalities,Subcutaneous tumor,1.987162775,CCDC25;CXCR4;MAF;SIX1;SLC12A5;VCAN
+Cancer;Organismal Injury and Abnormalities,Extrapancreatic malignant tumor,1.978810701,CXCR4;DNMT3B;EBF1;JUN;NCOR2;ROBO1;SFMBT2;SLIT2;TGFBR3;VCAN
+Embryonic Development;Organismal Development,Development of face,1.978810701,GRHL2;NOG
+Cellular Movement,Migration of melanoma cell lines,1.978810701,ROBO1;SLIT2
+Organismal Development,Growth of multicellular organism,1.966576245,GRHL2;PKDCC;SLC12A5
+Connective Tissue Development and Function;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of limb bone,1.962573502,EBF1;NOG
+Cellular Development,Commitment of cells,1.954677021,EBF1;ROR2;SIX1
+Embryonic Development;Organismal Development,Morphogenesis of head,1.950781977,MAB21L2;NOG;ROR2;SIX1
+Dermatological Diseases and Conditions;Organismal Injury and Abnormalities,Psoriatic lesion,1.950781977,STIM1
+Cellular Assembly and Organization,Maintenance of myelin sheath,1.950781977,CXCR4
+Cell Death and Survival;Cellular Function and Maintenance;Connective Tissue Development and Function,Colony survival of fibroblast cell lines,1.950781977,JUN
+Hair and Skin Development and Function;Nervous System Development and Function;Organ Morphology;Tissue Morphology,Quantity of Merkel cells,1.950781977,NOG
+Organismal Development,Adhesion of peritoneum,1.950781977,ITGA3
+Cellular Assembly and Organization,Resealing of plasma membrane,1.950781977,MYH10
+Organismal Injury and Abnormalities;Respiratory Disease,Lack of olfactory epithelium,1.950781977,SIX1
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of trochanter,1.950781977,TGFBR3
+Cellular Movement;Embryonic Development,Chemotaxis of embryonic cell lines,1.950781977,LOX
+Cellular Function and Maintenance;Cellular Movement;Hematological System Development and Function;Infectious Diseases,Release of neutrophils,1.950781977,CXCR4
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Formation of olfactory receptor neurons,1.950781977,EBF2
+Cell Death and Survival;Cellular Function and Maintenance;Embryonic Development,Colony survival of embryonic cell lines,1.950781977,JUN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of mesencephalic nucleus,1.950781977,KIF2A
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of visceral motor neurons,1.950781977,TBX20
+Cellular Movement;Hematological System Development and Function;Hematopoiesis,Homing of hematopoietic stem cells,1.950781977,CXCR4
+Cellular Movement;Hematological System Development and Function;Hematopoiesis;Immune Cell Trafficking;Inflammatory Response,Migration of plasmacytoid precursor dendritic cells,1.950781977,CXCR4
+Cancer;Endocrine System Disorders;Gastrointestinal Disease;Organismal Injury and Abnormalities,Onset of tumorigenesis of pancreatic tumor,1.950781977,STAG1
+Cardiovascular System Development and Function;Organismal Development,Development of descending aorta,1.950781977,LOX
+Cell Death and Survival;Cellular Development;Cellular Function and Maintenance,Self-renewal of breast cancer cell lines,1.950781977,SIX1
+Embryonic Development;Organismal Development;Tissue Development,Formation of olfactory placode,1.950781977,SIX1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of cerebral aqueduct,1.950781977,MYH10
+Cellular Development;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Maturation of oligodendrocyte precursor cells,1.950781977,CXCR4
+Nervous System Development and Function;Tissue Morphology,Quantity of trigeminal ganglion neurons,1.950781977,NOG
+Embryonic Development;Organismal Development;Reproductive System Development and Function;Tissue Development,Morphogenesis of genital bud,1.950781977,ROR2
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of disorganized cortical plate,1.950781977,TOP2B
+Cellular Assembly and Organization;Nervous System Development and Function,Complexity of apical processes,1.950781977,ITGA3
+Organismal Injury and Abnormalities,Lack of vomeronasal organ,1.950781977,SIX1
+Neurological Disease;Ophthalmic Disease;Organismal Injury and Abnormalities,Abnormal morphology of disorganized ganglion cell layer,1.950781977,ITGA3
+Organismal Injury and Abnormalities;Respiratory Disease,Lack of pulmonary alveolus,1.950781977,TCF21
+Cell-To-Cell Signaling and Interaction;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Growth of neuromuscular synapse,1.950781977,SIX1
+Developmental Disorder;Organismal Injury and Abnormalities,Hypoplasia of maxillary shelf,1.950781977,ESRP1
+Cardiovascular Disease;Cardiovascular System Development and Function;Organ Morphology;Organismal Development;Organismal Injury and Abnormalities,Mass of right ventricle,1.950781977,HMOX1
+Neurological Disease;Organismal Injury and Abnormalities,Lack of vestibulocochlear cranial nerve ganglion,1.950781977,SIX1
+Auditory Disease;Organismal Injury and Abnormalities,Abnormal morphology of dilated endolymphatic duct,1.950781977,SIX1
+Developmental Disorder;Endocrine System Disorders;Neurological Disease;Organismal Injury and Abnormalities;Reproductive System Disease,Hypogonadotropic hypogonadism,1.950781977,EBF2
+Auditory and Vestibular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Formation of vestibule,1.950781977,SIX1
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of third cerebral ventricle,1.950781977,MYH10
+Organismal Injury and Abnormalities;Renal and Urological Disease,Lack of urinary bladder,1.950781977,ITGA3
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of ventral striatum,1.950781977,EBF1
+Cellular Movement;Hematological System Development and Function,Redistribution of megakaryocytes,1.950781977,CXCR4
+Cell-To-Cell Signaling and Interaction,Detachment of podocytes,1.950781977,ITGA3
+Embryonic Development;Organismal Development;Tissue Development,Formation of rostral migratory stream,1.950781977,CXCR4
+Cellular Development;Cellular Growth and Proliferation;Hematological System Development and Function;Lymphoid Tissue Structure and Development,Proliferation of central memory cytotoxic T cells,1.950781977,CXCR4
+Embryonic Development;Organismal Development;Tissue Development,Morphogenesis of neural plate,1.950781977,NOG
+Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Development of cortical subplate,1.950781977,TOP2B
+Lymphoid Tissue Structure and Development;Tissue Morphology,Quantity of B-cell follicle,1.950781977,CXCR4
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Growth of thalamocortical axons,1.950781977,CXCR4
+Nervous System Development and Function,Regeneration of facial nerve,1.950781977,JUN
+Cellular Movement,Dissemination of lymphoma cell lines,1.950781977,CXCR4
+Lipid Metabolism;Molecular Transport;Small Molecule Biochemistry,Deposition of lipid,1.946921557,EBF1;STIM1
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of limb,1.935542011,ITGA3;PKDCC;ROR2;TGFBR3
+Cellular Development;Cellular Growth and Proliferation;Connective Tissue Development and Function,Proliferation of fibroblast cell lines,1.935542011,GRHL2;JUN;LOX;SIX1;VCAN
+Cardiovascular System Development and Function;Organ Development,Heart rate,1.931814138,CACNA2D2;HMOX1;TGFBR3;TMEM38B
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Humoral Immune Response;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Differentiation of plasma cells,1.91721463,CXCR4;EBF1
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of maxilla,1.91721463,PKDCC;ROR2
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of spinal cord,1.91721463,NOG;TOP2B
+Cardiovascular Disease;Neurological Disease;Organismal Injury and Abnormalities,Cerebrovascular dysfunction,1.91721463,KRIT1;STIM1;VCAN
+Cell Morphology;Organismal Injury and Abnormalities,Abnormal morphology of epithelial cells,1.913640169,JUN;NCOA2;RB1CC1;TMEM38B
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of autopod,1.906578315,ITGA3;ROR2
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders;Skeletal and Muscular System Development and Function,Rib fusion,1.89279003,ROR2;TGFBR3
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of olfactory bulb,1.89279003,EBF2;SLIT2
+Cellular Movement,Cellular infiltration,1.89279003,HMOX1;JUN;LOX;NCOA2;NOG;RB1CC1;STIM1
+Cellular Development,Maturation of cells,1.88941029,CXCR4;HMOX1;NCOA2;NCOR2;NOG
+Gastrointestinal Disease;Hepatic System Development and Function;Hepatic System Disease;Organismal Injury and Abnormalities,Abnormal morphology of liver,1.886056648,ADAR;JUN;MYH10;RB1CC1
+Organ Morphology;Skeletal and Muscular System Development and Function;Tissue Morphology,Quantity of muscle cells,1.886056648,SIX1;TGFBR3;TMEM38B
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Cellular infiltration by macrophages,1.876148359,HMOX1;LOX;NOG;RB1CC1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Vascular lesion,1.869666232,HMOX1;KRIT1;LOX;VCAN
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Growth of axons,1.866461092,CXCR4;KIF2A;ROBO1
+Cellular Movement,Migration of progenitor cells,1.863279433,CXCR4;SIX1
+Connective Tissue Development and Function;Embryonic Development;Organ Morphology;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Length of long bones,1.863279433,PKDCC;ROR2
+Cellular Movement,Cell movement of tumor cell lines,1.860120914,CXCR4;GRHL2;ROBO1;SLIT2
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of limb bone,1.8569852,PKDCC;ROR2;TGFBR3
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of nephron,1.8569852,GNE;HMOX1;ITGA3
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Remodeling of dendritic spines,1.853871964,ROR2
+Embryonic Development;Organismal Development;Tissue Development,Formation of metanephric bud,1.853871964,NOG
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of trochlear nerve,1.853871964,NR6A1
+Neurological Disease;Organismal Injury and Abnormalities,Narcolepsy,1.853871964,EBF2
+Organismal Development,Length of tail,1.853871964,ROR2
+Cellular Development;Embryonic Development;Organ Development;Organismal Development;Reproductive System Development and Function,Maturation of spermatids,1.853871964,NCOA2
+Cellular Assembly and Organization;Cellular Function and Maintenance;Hematological System Development and Function,Release of dense granule,1.853871964,PKDCC
+Behavior,Curl of body trunk,1.853871964,SLC12A5
+Cardiovascular Disease;Organismal Injury and Abnormalities;Renal and Urological Disease,Congestion of vasculature in kidney,1.853871964,CXCR4
+Digestive System Development and Function;Organ Morphology;Organismal Development,Length of intestinal villus,1.853871964,JUN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of inferior olivary nucleus,1.853871964,KIF2A
+Cellular Movement,Migration of neural stem cells,1.853871964,CXCR4
+Cell Morphology;Ophthalmic Disease;Organismal Injury and Abnormalities,Abnormal morphology of retinal progenitor cells,1.853871964,MAB21L2
+Hair and Skin Development and Function;Organ Development,Growth of hair follicle,1.853871964,NOG
+Embryonic Development;Organismal Development;Tissue Development,Formation of visceral endoderm,1.853871964,MYH10
+Cell-mediated Immune Response;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Development of intraepithelial T lymphocytes,1.853871964,STIM1
+Auditory Disease;Neurological Disease;Organismal Injury and Abnormalities,Lack of vestibule,1.853871964,SIX1
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of fourth cerebral ventricle,1.853871964,MYH10
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of beige adipocytes,1.853871964,EBF2
+Carbohydrate Metabolism;Nucleic Acid Metabolism;Small Molecule Biochemistry,Synthesis of CMP-sialic acid,1.853871964,GNE
+Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Morphology;Tissue Morphology,Quantity of pro T4 thymocytes,1.853871964,ADAR
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of descending thoracic aorta,1.853871964,LOX
+Cell-To-Cell Signaling and Interaction;Cellular Movement,Recruitment of bone marrow cells,1.853871964,CXCR4
+Molecular Transport;Small Molecule Biochemistry,Quantity of heme,1.853871964,HMOX1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of arterial cone,1.853871964,CXCR4
+Cellular Movement;Nervous System Development and Function,Guidance of commissural axons,1.853871964,ROBO1
+Organismal Injury and Abnormalities;Reproductive System Disease,Dysplasia of genital organ,1.853871964,ROR2
+Developmental Disorder;Organismal Injury and Abnormalities,Postnatal growth retardation,1.853871964,SIX1
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of external granular layer,1.853871964,CXCR4
+Nervous System Development and Function;Organ Development,Function of central pattern generator,1.853871964,SLC12A5
+Cancer;Hematological Disease;Immunological Disease;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of T-cell non-Hodgkin lymphoma,1.853871964,DNMT3B
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of glial progenitor cells,1.853871964,VCAN
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of olfactory pit,1.853871964,ESRP1
+Hematological System Development and Function;Lymphoid Tissue Structure and Development;Tissue Morphology,Morphology of B-cell follicle,1.853871964,CXCR4
+Cell-mediated Immune Response;Cell-To-Cell Signaling and Interaction;Cellular Function and Maintenance;Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Retention of T lymphocytes,1.853871964,CXCR4
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of tricuspid valve,1.853871964,TBX20
+Developmental Disorder;Organismal Injury and Abnormalities,Stenosis of outflow tract,1.853871964,MYH10
+Hematological System Development and Function;Hematopoiesis;Tissue Morphology,Quantity of orthochromic normoblasts,1.853871964,MAF
+Infectious Diseases;Organismal Injury and Abnormalities,HIV infection,1.853871964,CXCR4
+Cancer;Organismal Injury and Abnormalities,Malignant solid organ tumor,1.850780887,HMOX1;SFMBT2;TOP2B
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of brown adipocytes,1.850780887,EBF2;SIX1
+Cell Morphology,Size of cells,1.844663963,AFF4;ITGA3;KIF2A;NCOA2;NCOR2;STIM1
+Auditory and Vestibular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of inner ear,1.838631998,MAF;ROR2;SIX1
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Branching of axons,1.838631998,KIF2A;ROR2
+Organismal Development,Fat body mass,1.838631998,NCOR2;STIM1
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function,Morphogenesis of embryonic digit,1.838631998,GRHL2;ROR2
+Embryonic Development;Organismal Development,Development of genitourinary system,1.832682665,AFF4;CXCR4;ITGA3;MYH10;NCOA2;NOG;SIX1;SLIT2;TCF21;TGFBR3
+Nervous System Development and Function;Tissue Morphology,Quantity of central nervous system cells,1.832682665,CACNA2D2;CXCR4;RB1CC1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of aorta,1.826813732,JUN;LOX
+Cellular Movement,Cell movement of progenitor cells,1.826813732,CXCR4;SIX1
+Cancer;Organismal Injury and Abnormalities,Metastasis of tumor cells,1.826813732,CXCR4;ITGA3
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Cellular infiltration by phagocytes,1.815308569,HMOX1;LOX;NOG;RB1CC1;STIM1
+Embryonic Development;Organ Development;Organismal Development;Renal and Urological System Development and Function;Tissue Development,Morphogenesis of metanephric bud,1.812479279,SIX1;TCF21
+Digestive System Development and Function,Formation of secondary palate,1.812479279,PKDCC;ROR2
+Organismal Injury and Abnormalities,Abdominal lesion,1.812479279,ADAR;CXCR4;DNMT3B;HMOX1;ITGA3;JUN;RB1CC1;SFMBT2;STAG1;VCAN
+Hematological System Development and Function;Tissue Morphology,Quantity of blood cells,1.809668302,ADAR;CXCR4;EBF1;HMOX1;ITGA3;JUN;MAF;NCOA2;NCOR2;RB1CC1;VCAN
+Cellular Growth and Proliferation;Tissue Development,Proliferation of central nervous system cells,1.806875402,NCOR2;SLIT2;VCAN
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of astrocytes,1.801342913,NOG;VCAN
+Skeletal and Muscular System Development and Function,Morphology of muscle,1.795880017,MYH10;NOG;SIX1;STIM1
+Cancer;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Development of liver tumor,1.795880017,JUN;STAG1;VCAN
+Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of smooth muscle,1.790484985,CXCR4;LOX
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Migration of antigen presenting cells,1.790484985,CXCR4;HMOX1;SLIT2
+Digestive System Development and Function;Embryonic Development;Organismal Development,Development of gastrointestinal tract,1.779891912,PKDCC;SIX1;TCF21;TGFBR3
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Branching of neurites,1.779891912,ITGA3;KIF2A;MAPK6;ROR2
+Cellular Development;Embryonic Development;Organismal Development;Tissue Development,Differentiation of mesenchymal cells,1.777283529,NOG;TCF21
+Developmental Disorder;Organismal Injury and Abnormalities;Renal and Urological Disease,Hypoplasia of kidney,1.777283529,SIX1;TCF21
+Organismal Injury and Abnormalities,Size of lesion,1.777283529,CXCR4;ESRP1;HMOX1;JUN;KRIT1;MAF
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Width of cranium,1.774690718,ROR2
+Cellular Assembly and Organization;Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of olfactory glomeruli,1.774690718,EBF2
+Cell Cycle;Gene Expression,Binding of interferon-stimulated response element,1.774690718,NCOA2
+Amino Acid Metabolism;Molecular Transport;Small Molecule Biochemistry,Uptake of glutamine,1.774690718,ITGA3
+Cardiovascular Disease;Connective Tissue Disorders;Organismal Injury and Abnormalities,Abnormal morphology of epicardium,1.774690718,TGFBR3
+Cell Death and Survival,Killing of fibroblasts,1.774690718,ADAR
+Cell-mediated Immune Response;Cell-To-Cell Signaling and Interaction;Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Recruitment of regulatory T lymphocytes,1.774690718,JUN
+Developmental Disorder;Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of urogenital sinus,1.774690718,ITGA3
+Cellular Development;Cellular Growth and Proliferation;Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Formation of colony forming unit osteoblasts,1.774690718,NOG
+Cell-mediated Immune Response;Cellular Movement;Hematological System Development and Function;Hematopoiesis;Immune Cell Trafficking,Emigration of thymocytes,1.774690718,CXCR4
+Cellular Development;Cellular Growth and Proliferation;Organ Development;Reproductive System Development and Function,Proliferation of prostate cells,1.774690718,JUN
+Cell-To-Cell Signaling and Interaction;Cellular Movement;Nervous System Development and Function,Contact repulsion of axons,1.774690718,SLIT2
+Cellular Development;Cellular Growth and Proliferation;Hematological System Development and Function;Hematopoiesis;Tissue Development,Hematopoiesis of erythroid precursor cells,1.774690718,ADAR
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of nasal prominence,1.774690718,ESRP1
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of pulmonary acinus,1.774690718,LOX
+Nervous System Development and Function,Development of vagus nerve,1.774690718,SIX1
+Organismal Injury and Abnormalities;Respiratory Disease,Hemothorax,1.774690718,LOX
+Auditory Disease;Organismal Injury and Abnormalities,Lack of cochlea,1.774690718,SIX1
+Connective Tissue Development and Function;Tissue Development,Accumulation of white adipose tissue,1.774690718,NCOA2
+Organismal Development,Morphology of face,1.774690718,ROR2
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders;Tissue Morphology,Fracture of long bones,1.774690718,NOG
+Cell-To-Cell Signaling and Interaction;Hematological System Development and Function,Binding of CD4+ T-lymphocytes,1.774690718,CXCR4
+Cardiovascular System Development and Function;Organ Morphology;Organismal Development;Renal and Urological System Development and Function;Tissue Morphology,Quantity of glomerular capillary,1.774690718,ITGA3
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of pons,1.774690718,KIF2A
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of mandibular angle,1.774690718,ROR2
+Embryonic Development;Organ Development;Organ Morphology;Organismal Development,Induction of heart,1.774690718,ROBO1
+Cellular Movement,Infiltration by lymphoma cell lines,1.774690718,JUN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of lateral geniculate nucleus,1.774690718,MYCBP2
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal morphology of left lung,1.774690718,ITGA3
+Cellular Assembly and Organization,Remodeling of F-actin structure,1.774690718,SLIT2
+Tissue Morphology,Quantity of extracellular matrix,1.774690718,TMEM38B
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Mobilization of neutrophils,1.774690718,CXCR4
+Connective Tissue Disorders;Developmental Disorder;Ophthalmic Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Hypertelorism of eye,1.774690718,ROR2
+Cardiovascular Disease;Organismal Injury and Abnormalities,Aneurysm of ascending aorta,1.774690718,LOX
+Nervous System Development and Function;Tissue Development,Regeneration of optic nerve,1.774690718,CXCR4
+Organismal Development;Tissue Development,Formation of basal lamina,1.774690718,ITGA3
+Cellular Function and Maintenance;Embryonic Development,Cell saturation density of embryonic cell lines,1.774690718,JUN
+Cellular Function and Maintenance,Endocytosis by fibroblasts,1.774690718,STIM1
+Embryonic Development;Organismal Development;Reproductive System Development and Function,Development of reproductive system,1.769551079,AFF4;CXCR4;MYH10;NCOA2;NOG;SLIT2;TCF21;TGFBR3
+Cardiovascular Disease;Organismal Injury and Abnormalities,Reperfusion injury of organ,1.76700389,HMOX1;JUN
+Connective Tissue Development and Function;Hematological System Development and Function;Hematopoiesis;Organismal Development;Tissue Morphology,Quantity of red blood cells,1.764471553,HMOX1;JUN;MAF
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of neurons,1.764471553,EBF1;EBF2;NCOR2;SIX1;TBX20
+Digestive System Development and Function;Organismal Development,Morphology of digestive system,1.752026734,JUN;MAPK6;SIX1;STIM1;TGFBR3
+Cell-To-Cell Signaling and Interaction,Adhesion of tumor cell lines,1.742321425,ITGA3;VCAN
+Organismal Injury and Abnormalities,Dehydration of mice,1.742321425,CACNA2D2;ITGA3
+Cancer;Organismal Injury and Abnormalities,Primary neoplasm,1.732828272,CXCR4;DNMT3B
+Cellular Function and Maintenance;Protein Synthesis,Expression of protein,1.723538196,JUN;NCOA2;STIM1
+Cancer;Organismal Injury and Abnormalities;Respiratory Disease,Lung tumor,1.723538196,CXCR4;JUN;ROBO1;ROR2;STAG1
+Cellular Development;Tissue Development,Differentiation of bone marrow cells,1.718966633,ADAR;JUN;LOX
+Cardiovascular Disease;Neurological Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Dilated cardiomyopathy,1.718966633,ADAR;RB1CC1;TBX20
+Cancer;Organismal Injury and Abnormalities,Growth of solid tumor,1.71219827,CCDC25;CXCR4;DNMT3B;HMOX1;MAF;SLC12A5;VCAN
+Connective Tissue Development and Function;Tissue Morphology,Quantity of connective tissue cells,1.709965389,DNMT3B;EBF1;NCOA2;NOG
+Cancer;Gastrointestinal Disease;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of digestive organ tumor,1.709965389,CXCR4;JUN
+Cellular Assembly and Organization;DNA Replication; Recombination; and Repair,Rearrangement of chromosomes,1.707743929,DNMT3B
+Hematological System Development and Function;Hematopoiesis;Tissue Morphology,Quantity of colony-forming unit blood cells,1.707743929,CXCR4
+Cellular Movement;Connective Tissue Development and Function,Chemotaxis of fibroblast cell lines,1.707743929,LOX
+Cellular Function and Maintenance;Connective Tissue Development and Function,Cell saturation density of fibroblast cell lines,1.707743929,JUN
+Cellular Function and Maintenance,Endocytosis by dendritic cells,1.707743929,HMOX1
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Humoral Immune Response;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Differentiation of plasmablasts,1.707743929,CXCR4
+Cell-To-Cell Signaling and Interaction,Interaction of bone marrow stromal cells,1.707743929,JUN
+Cell Death and Survival;Neurological Disease;Organismal Injury and Abnormalities,Apoptosis of cerebellar granule cell,1.707743929,CACNA2D2
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Formation of bronchiole,1.707743929,TCF21
+Cardiovascular System Development and Function;Cellular Development;Tissue Development,Endothelial mesenchymal transition of endothelial cells,1.707743929,KRIT1
+Digestive System Development and Function;Organ Morphology;Organismal Development,Size of submandibular gland,1.707743929,SIX1
+Cell Cycle;Hepatic System Development and Function,Mitosis of hepatocytes,1.707743929,JUN
+Molecular Transport,Export of heavy metal,1.707743929,HMOX1
+Cell Cycle;Gene Expression,Binding of PPAR response element,1.707743929,NCOA2
+Cell Morphology;Organismal Injury and Abnormalities;Renal and Urological Disease,Lack of pedicels,1.707743929,ITGA3
+Hair and Skin Development and Function,Induction of hair follicle,1.707743929,NOG
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of external granule cell layer,1.707743929,CXCR4
+Cell-To-Cell Signaling and Interaction;Cellular Function and Maintenance;Inflammatory Response,Phagocytosis by dendritic cells,1.707743929,HMOX1
+Organ Morphology;Reproductive System Development and Function;Tissue Morphology,Quantity of ova,1.707743929,TGFBR3
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of mandibular condyle,1.707743929,ROR2
+Cell Death and Survival,Opsonization,1.707743929,MYO18A
+Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphogenesis of notochord,1.707743929,NOG
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Formation of granule cells,1.707743929,CXCR4
+Hereditary Disorder;Organismal Injury and Abnormalities;Renal and Urological Disease,Familial nephrotic syndrome,1.707743929,ITGA3
+Cancer;Cell-To-Cell Signaling and Interaction;Organismal Injury and Abnormalities,Activation of cancer cells,1.707743929,CXCR4
+Cellular Function and Maintenance;Protein Synthesis,Expression of reporter protein,1.707743929,NCOA2
+Cellular Movement;Hematological System Development and Function,Migration by hematopoietic stem cells,1.707743929,CXCR4
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of oculomotor nerve,1.707743929,NR6A1
+Embryonic Development;Organismal Development;Tissue Development,Development of metanephric mesenchyme,1.707743929,SIX1
+Cardiovascular System Development and Function;Tissue Morphology,Thickness of aorta wall,1.707743929,LOX
+Cell-mediated Immune Response;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Differentiation of Tr1 cells,1.707743929,MAF
+Cellular Development;Connective Tissue Development and Function;Tissue Development,Differentiation of cardiac fibroblasts,1.707743929,LOX
+Cancer;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of tumor,1.707743929,CXCR4;DNMT3B;JUN;TOP2B
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of sternum,1.698970004,PKDCC;TGFBR3
+Cancer;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Myosarcoma,1.698970004,HMOX1;SFMBT2
+Cellular Development,Immortalization,1.698970004,DNMT3B;JUN
+Hematological System Development and Function;Tissue Morphology,Quantity of leukocytes,1.696803943,ADAR;CXCR4;EBF1;HMOX1;ITGA3;MAF;NCOA2;NCOR2;RB1CC1;VCAN
+Cardiovascular System Development and Function;Organ Development;Skeletal and Muscular System Development and Function,Function of cardiac muscle,1.690369833,HMOX1;MYH10;TMEM38B
+Cell Morphology;Connective Tissue Development and Function,Morphology of fibroblast cell lines,1.690369833,GRHL2;JUN
+Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Liver lesion,1.68613278,ADAR;CXCR4;HMOX1;JUN;RB1CC1;STAG1;VCAN
+Cancer;Organismal Injury and Abnormalities,Growth of subcutaneous tumor,1.684029655,CCDC25;CXCR4;MAF;SLC12A5;VCAN
+Cell-mediated Immune Response;Cell-To-Cell Signaling and Interaction;Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Recruitment of T lymphocytes,1.679853714,CXCR4;JUN
+Cellular Movement,Cellular infiltration by myeloid cells,1.673664139,HMOX1;LOX;NOG;RB1CC1;STIM1
+Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation,Assembly of cells,1.669586227,CXCR4;JUN;MYH10
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of epiphyseal growth plate,1.669586227,EBF1;PKDCC
+Cancer;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of malignant tumor,1.663540266,DNMT3B;JUN;TOP2B
+Cellular Development;Skeletal and Muscular System Development and Function;Tissue Development,Differentiation of muscle cells,1.661543506,LOX;NOG;SIX1;STIM1
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of lateral cerebral ventricle,1.659555885,MYCBP2;MYH10
+Endocrine System Development and Function;Molecular Transport;Small Molecule Biochemistry,Secretion of hormone,1.659555885,EBF2;ROBO1
+Cell Death and Survival;Organismal Injury and Abnormalities,Cell death of immune cells,1.659555885,ADAR;CXCR4;DNMT3B;EBF1;HMOX1;JUN
+Ophthalmic Disease;Organismal Injury and Abnormalities,Abnormal morphology of eye,1.653647026,ITGA3;MAB21L2;MAF;MYH10
+Cell Death and Survival;Organismal Injury and Abnormalities,Apoptosis of fibroblasts,1.653647026,JUN;RB1CC1;TOP2B
+Connective Tissue Development and Function;Embryonic Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Morphology of trabecular bone,1.653647026,EBF1;NCOA2;NOG
+Gene Expression,RNA post-transciptional gene silencing,1.651695137,ADAR
+Cell-mediated Immune Response;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Arrest in development of pro-T lymphocytes,1.651695137,CXCR4
+Embryonic Development;Hematological System Development and Function;Hematopoiesis;Tissue Morphology,Quantity of lymphoid-primed multipotent progenitor cells,1.651695137,CXCR4
+Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Respiratory System Development and Function;Tissue Development,Morphogenesis of lung lobe,1.651695137,GRHL2
+Cardiovascular Disease;Organismal Injury and Abnormalities,Valvular regurgitation of semilunar valve,1.651695137,LOX
+Cell Cycle;Connective Tissue Development and Function,Arrest in G2/M phase of fibroblast cell lines,1.651695137,JUN
+Cell Morphology;Cellular Movement;Hair and Skin Development and Function,Cell spreading of keratinocytes,1.651695137,ITGA3
+Cardiovascular System Development and Function;Organismal Development,Development of ascending aorta,1.651695137,LOX
+Immunological Disease;Organismal Injury and Abnormalities,Lack of thymus gland,1.651695137,SIX1
+Organismal Development;Organismal Injury and Abnormalities,Development of hamartoma,1.651695137,NOG
+Organismal Injury and Abnormalities;Respiratory Disease,Abnormal composition of pulmonary surfactant,1.651695137,TMEM38B
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Tissue Development,Development of alveolar saccule,1.651695137,MAPK6
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of lateral ganglionic eminences,1.651695137,EBF1
+Reproductive System Development and Function,Ejection of breast milk,1.651695137,ITGA3
+Cellular Development;Cellular Growth and Proliferation;Skeletal and Muscular System Development and Function,Development of bone cell lines,1.651695137,NOG
+Connective Tissue Disorders;Organismal Injury and Abnormalities,Hemoperitoneum,1.651695137,LOX
+Cell-To-Cell Signaling and Interaction;Cellular Compromise;Embryonic Development,Oxidative stress response of embryonic cell lines,1.651695137,STIM1
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of Purkinje cells,1.651695137,CXCR4
+Cardiovascular System Development and Function;Organismal Development,Formation of aorta,1.651695137,JUN
+Cellular Assembly and Organization;Cellular Function and Maintenance;Cellular Movement,Movement of actin filaments,1.651695137,MYH10
+Small Molecule Biochemistry,Metabolism of heme,1.651695137,HMOX1
+Cellular Development;Cellular Growth and Proliferation;Digestive System Development and Function;Hepatic System Development and Function;Organ Development;Tissue Development,Proliferation of oval cells,1.651695137,CXCR4
+Inflammatory Disease;Organismal Injury and Abnormalities;Respiratory Disease,Rhinitis,1.651695137,CACNA2D2
+DNA Replication; Recombination; and Repair;Energy Production;Nucleic Acid Metabolism;Small Molecule Biochemistry,Hydrolysis of ATP,1.651695137,MYO18A
+Cardiovascular Disease;Organismal Injury and Abnormalities,Stabilization of atherosclerotic lesion,1.651695137,HMOX1
+Organismal Injury and Abnormalities;Renal and Urological Disease,Abnormal morphology of distal convoluted tubule,1.651695137,ITGA3
+Cellular Function and Maintenance;Hair and Skin Development and Function,Melanogenesis of melanoma cell lines,1.651695137,STIM1
+Cell Cycle;Embryonic Development,Arrest in G2/M phase of embryonic cell lines,1.651695137,JUN
+Neurological Disease;Ophthalmic Disease;Organismal Injury and Abnormalities,Abnormal morphology of nerve fiber layer of retina,1.651695137,ITGA3
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of abnormally sized somites,1.651695137,ROR2
+Organismal Injury and Abnormalities;Renal and Urological Disease,Bleeding of kidney,1.651695137,CXCR4
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Osteopenia of tibia,1.651695137,EBF1
+Nervous System Development and Function,Development of glossopharyngeal nerve,1.651695137,SIX1
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Chemotaxis of bone marrow-derived dendritic cells,1.651695137,CXCR4
+Cellular Function and Maintenance;DNA Replication; Recombination; and Repair,Biosynthesis of DNA,1.651695137,LOX
+Cell Morphology;Cellular Assembly and Organization;Nervous System Development and Function;Tissue Morphology,Size of dendritic trees,1.651695137,ITGA3
+Cancer;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of melanoma,1.651695137,TOP2B
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Hematopoiesis of bone marrow cells,1.649751982,ADAR;LOX
+Cell Death and Survival;Connective Tissue Development and Function,Cell viability of fibroblasts,1.638272164,JUN;TOP2B
+DNA Replication; Recombination; and Repair,Synthesis of DNA,1.638272164,JUN;LOX;MAF
+Cell Morphology;Cellular Assembly and Organization;Cellular Function and Maintenance;Nervous System Development and Function,Extension of axons,1.628932138,ROR2;SLIT2
+Cellular Development,Differentiation of heart cells,1.628932138,LOX;NOG
+Developmental Disorder;Ophthalmic Disease;Organismal Injury and Abnormalities,Microphthalmia,1.628932138,DNMT3B;MAF
+Cellular Movement,Invasion of tumor cell lines,1.627087997,ITGA3;JUN;NCOA2
+Cellular Development,Differentiation of progenitor cells,1.616184634,ADAR;AFF4;EBF1;EBF2;LOX
+Neurological Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Paralysis,1.610833916,HMOX1;TOP2B
+Neurological Disease;Organismal Injury and Abnormalities,Bleeding of nervous system,1.610833916,DNMT3B;KRIT1
+RNA Post-Transcriptional Modification,Splicing of RNA,1.610833916,ESRP1;JUN
+Cellular Movement,Cell movement of connective tissue cells,1.602059991,CXCR4;JUN;MYH10
+Hematological Disease;Organismal Injury and Abnormalities,Abnormal morphology of bone marrow,1.600326279,ADAR;EBF1
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Development of cerebral hemisphere,1.600326279,CXCR4;MYH10
+Cell Signaling;Molecular Transport;Vitamin and Mineral Metabolism,Concentration of Ca2+,1.600326279,STIM1;TMEM38B
+Hematological System Development and Function;Inflammatory Response;Tissue Morphology,Quantity of blood platelets,1.600326279,CXCR4;HMOX1
+Hematological System Development and Function;Inflammatory Response;Tissue Morphology,Quantity of CD11b+ cells,1.600326279,NCOA2
+Cardiovascular System Development and Function;Connective Tissue Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of pericardium,1.600326279,TBX20
+Embryonic Development;Organismal Development;Tissue Development,Development of atrioventricular canal,1.600326279,TBX20
+Connective Tissue Disorders;Developmental Disorder;Gastrointestinal Disease;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Hypoplasia of midface,1.600326279,ROR2
+Cellular Function and Maintenance,Migration of Nucleus,1.600326279,MYH10
+Embryonic Development;Organismal Development;Tissue Development,Development of floor plate,1.600326279,NOG
+Cellular Development;Connective Tissue Development and Function;Embryonic Development,Adipogenesis of mesenchymal stem cells,1.600326279,NOG
+Cellular Development;Respiratory System Development and Function;Tissue Development,Differentiation of type II pneumocytes,1.600326279,MAPK6
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development;Visual System Development and Function,Development of lens tissue,1.600326279,MAF
+Connective Tissue Development and Function;Tissue Morphology,Mass of retroperitoneal white adipose tissue,1.600326279,AFF4
+Cell Cycle;Gene Expression,Binding of C/EBP binding site,1.600326279,NCOA2
+Cardiovascular Disease;Cardiovascular System Development and Function;Inflammatory Disease;Inflammatory Response;Organismal Injury and Abnormalities,Inflammation of aorta,1.600326279,HMOX1
+Cancer;Endocrine System Disorders;Gastrointestinal Disease;Organismal Injury and Abnormalities;Tissue Morphology,Quantity of pancreatic tumor,1.600326279,CXCR4
+Cell-mediated Immune Response;Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response;Lymphoid Tissue Structure and Development,Chemotaxis of CD4+ T-lymphocytes,1.600326279,CXCR4
+Cellular Development;Organismal Development,Differentiation of artery,1.600326279,CXCR4
+Auditory and Vestibular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Tissue Development,Development of external ear,1.600326279,SIX1
+Carbohydrate Metabolism;Small Molecule Biochemistry,Metabolism of N-acetylneuraminic acid,1.600326279,GNE
+Developmental Disorder;Organismal Development;Organismal Injury and Abnormalities,Abnormal morphology of abdominal wall,1.600326279,SLC12A5
+Cell Cycle;Connective Tissue Development and Function,G1/S phase transition of fibroblasts,1.600326279,JUN
+Post-Translational Modification,Deacetylation of protein,1.600326279,NCOR2
+Embryonic Development;Organismal Development;Tissue Development,Development of apical ectodermal ridge,1.600326279,ITGA3
+Endocrine System Disorders;Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of rete testis,1.600326279,NCOA2
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of basisphenoid bone foramen,1.600326279,PKDCC
+Neurological Disease;Organismal Injury and Abnormalities,Abnormal morphology of fourth cerebral ventricle,1.600326279,MYH10
+Cell-To-Cell Signaling and Interaction;Hematological System Development and Function;Immune Cell Trafficking;Inflammatory Response,Binding of bone marrow-derived dendritic cells,1.600326279,CXCR4
+Developmental Disorder;Organismal Injury and Abnormalities,Abnormal morphology of nephrogenic zone,1.600326279,SLIT2
+Cellular Development;Skeletal and Muscular System Development and Function;Tissue Development,Cell differentiation of skeletal muscle,1.600326279,SIX1
+Cellular Development;Nervous System Development and Function;Tissue Development,Differentiation of neuroglia,1.596879479,CXCR4;NOG;VCAN
+Organismal Injury and Abnormalities,Oxidative stress,1.591760035,HMOX1;JUN
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of right ventricle,1.583359493,CXCR4;HMOX1
+Cancer;Organismal Injury and Abnormalities;Reproductive System Disease,Genital tumor,1.571865206,CXCR4;ITGA3;SFMBT2
+Cellular Development;Skeletal and Muscular System Development and Function,Differentiation of muscle cell lines,1.571865206,CXCR4;STIM1;TCF21
+Inflammatory Disease;Organismal Injury and Abnormalities;Respiratory Disease,Fibrosis of lung,1.571865206,JUN;LOX;SLIT2
+Cellular Movement,Cell movement of myeloid cells,1.571865206,CXCR4;HMOX1;LOX;NOG;RB1CC1;STIM1
+Cancer;Organismal Injury and Abnormalities,Pelvic tumor,1.567030709,CXCR4;ITGA3;SFMBT2
+Cardiovascular System Development and Function;Organ Morphology;Organismal Development;Skeletal and Muscular System Development and Function,Morphology of cardiac muscle,1.565431096,MYH10;NOG
+Cell Morphology;Cellular Movement;Nervous System Development and Function,Innervation of neurons,1.565431096,SLIT2;TOP2B
+Cardiovascular Disease;Cell Morphology;Organismal Injury and Abnormalities,Hypertrophy of heart cells,1.565431096,JUN;TGFBR3
+Hematological System Development and Function;Tissue Morphology,Quantity of myeloid cells,1.563837353,CXCR4;HMOX1;ITGA3;JUN;MAF;NCOA2;RB1CC1
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Nervous System Development and Function;Organismal Development;Tissue Development,Formation of dendrites,1.562249437,LOX;MAPK6;ROR2
+Cancer;Organismal Injury and Abnormalities;Tumor Morphology,Size of tumor,1.562249437,CXCR4;ESRP1;JUN;MAF
+Cellular Function and Maintenance,Biosynthesis of macromolecule,1.562249437,JUN;LOX;NCOA2;STIM1
+Cellular Movement;Hematological System Development and Function;Immune Cell Trafficking,Cellular infiltration by leukocytes,1.560667306,HMOX1;LOX;NCOA2;NOG;RB1CC1;STIM1
+Endocrine System Disorders;Metabolic Disease;Organismal Injury and Abnormalities,Impaired glucose tolerance,1.557520231,DNMT3B;MAPK6;NCOR2
+Cellular Movement,Migration of tumor cell lines,1.557520231,GRHL2;ROBO1;SLIT2
+Cancer;Hematological Disease;Organismal Injury and Abnormalities,Development of hematological system tumor,1.557520231,DNMT3B;ROBO1;STAG1
+Cellular Development;Cellular Growth and Proliferation;Hematological System Development and Function;Hematopoiesis;Tissue Development,Hematopoiesis of hematopoietic progenitor cells,1.555955204,ADAR;LOX
+Cell Morphology;Gastrointestinal Disease;Hepatic System Development and Function;Hepatic System Disease;Organismal Injury and Abnormalities,Abnormal morphology of hepatocytes,1.555955204,JUN;RB1CC1
+Cellular Assembly and Organization;Cellular Function and Maintenance,Localization of lysosome,1.555955204,KIF2A
+Cell Morphology,Loss of brush border,1.555955204,HMOX1
+Molecular Transport;Protein Synthesis;Protein Trafficking,Localization of protein-protein complex,1.555955204,DNMT3B
+Developmental Disorder;Organismal Injury and Abnormalities;Reproductive System Disease,Hypoplasia of placenta,1.555955204,NCOA2
+Cardiovascular System Development and Function;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Assembly of cardiomyocytes,1.555955204,MYH10
+Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of lactiferous duct,1.555955204,SLIT2
+Nervous System Development and Function,Development of trigeminal nerve,1.555955204,SIX1
+Skeletal and Muscular System Development and Function,Fusion of sacral vertebra,1.555955204,ROR2
+Cellular Development;Cellular Growth and Proliferation;Hematological System Development and Function;Hematopoiesis;Humoral Immune Response;Lymphoid Tissue Structure and Development,Expansion of pre-B lymphocytes,1.555955204,EBF1
+Embryonic Development;Organ Development;Organismal Development;Respiratory System Development and Function;Skeletal and Muscular System Development and Function;Tissue Development,Development of diaphragm,1.555955204,TCF21
+Cardiovascular Disease;Gastrointestinal Disease;Hepatic System Disease;Organismal Injury and Abnormalities,Reperfusion injury of liver,1.555955204,HMOX1
+Embryonic Development;Organismal Development;Tissue Development,Development of axial mesoderm,1.555955204,NOG
+Cellular Movement,Invasion of prostate cancer cell lines,1.555955204,NCOA2
+Cell Signaling,Muscarinic acetylcholine receptor; phospholipase C activating pathway,1.555955204,STIM1
+Cell Death and Survival;Organismal Injury and Abnormalities,Apoptosis of double-negative T lymphocyte,1.555955204,ADAR
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Lack of deltoid tuberosity,1.555955204,TGFBR3
+Cell Morphology;Nervous System Development and Function;Tissue Morphology,Morphology of growth cone,1.555955204,MYH10
+Immunological Disease;Organismal Injury and Abnormalities,Lack of spleen,1.555955204,TCF21
+Embryonic Development;Nervous System Development and Function;Organ Development;Organismal Development;Tissue Development,Remyelination of corpus callosum,1.555955204,CXCR4
+Cardiovascular Disease;Organismal Injury and Abnormalities;Tissue Morphology,Degeneration of blood vessel,1.555955204,HMOX1
+Developmental Disorder;Neurological Disease;Organismal Injury and Abnormalities,Agenesis of anterior commissure,1.555955204,MYCBP2
+Carbohydrate Metabolism;Drug Metabolism;Molecular Transport;Small Molecule Biochemistry,Accumulation of hyaluronic acid,1.555955204,VCAN
+Cellular Movement,Invasion of bacteria,1.555955204,HMOX1
+Cell Morphology;Hematological Disease;Immunological Disease;Organismal Injury and Abnormalities,Lack of B-1 lymphocytes,1.555955204,EBF1
+RNA Post-Transcriptional Modification,Splicing of primary transcript RNA,1.555955204,ESRP1
+Tissue Development,Formation of elastic fibers,1.555955204,LOX
+Cell-To-Cell Signaling and Interaction;Inflammatory Response,Innate immune response of tumor cell lines,1.555955204,KIF2A
+DNA Replication; Recombination; and Repair,Breakage of double-stranded DNA,1.555955204,TOP2B
+Endocrine System Disorders;Organismal Injury and Abnormalities;Reproductive System Disease,Abnormal morphology of testis,1.554395797,AFF4;EBF2;HMOX1;NCOA2
+Cellular Development;Cellular Growth and Proliferation;Nervous System Development and Function;Tissue Development,Outgrowth of axons,1.54668166,KIF2A;ROBO1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Ventricular dilatation,1.539102157,HMOX1;RB1CC1
+Organismal Injury and Abnormalities;Renal and Urological Disease,Glomerulosclerosis,1.53313238,CXCR4;HMOX1;JUN
+Neurological Disease;Organismal Injury and Abnormalities,Abnormality of peripheral nervous system,1.53313238,KIF2A;NR6A1;SIX1
+Developmental Disorder;Neurological Disease;Organismal Injury and Abnormalities,Congenital malformation of brain,1.53313238,CACNA2D2;NOG;ROR2
+Cell Morphology;Cellular Assembly and Organization;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Nervous System Development and Function;Organismal Development;Tissue Development,Formation of dendritic spines,1.530177984,MAPK6;ROR2
+Cardiovascular Disease;Connective Tissue Disorders;Organismal Injury and Abnormalities,Abnormal morphology of pericardium,1.530177984,NR6A1;TGFBR3
+Auditory and Vestibular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphogenesis of inner ear,1.530177984,ROR2;SIX1
+Cancer;Organismal Injury and Abnormalities,Abdominal neoplasm,1.524328812,CXCR4;DNMT3B;ITGA3;JUN;SFMBT2;STAG1;VCAN
+Cellular Movement,Chemotaxis,1.514278574,CXCR4;LOX;SLIT2;STIM1
+Developmental Disorder;Neurological Disease;Organismal Injury and Abnormalities,Hypoplasia of cerebellar vermis,1.514278574,CACNA2D2
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organismal Development;Skeletal and Muscular System Development and Function;Tissue Development,Development of myocardium,1.514278574,TGFBR3
+Cell-mediated Immune Response;Cellular Development;Cellular Function and Maintenance;Cellular Growth and Proliferation;Embryonic Development;Hematological System Development and Function;Hematopoiesis;Lymphoid Tissue Structure and Development;Organ Development;Organismal Development;Tissue Development,Commitment of T lymphocytes,1.514278574,EBF1
+Cell-To-Cell Signaling and Interaction;Cellular Function and Maintenance;Inflammatory Response,Phagocytosis of leukemia cell lines,1.514278574,HMOX1
+Cardiovascular Disease;Organismal Injury and Abnormalities,Formation of aneurysm in aorta,1.514278574,LOX
+Cellular Movement;Nervous System Development and Function,Migration of Schwann cells,1.514278574,CXCR4
+Embryonic Development;Organismal Development;Tissue Development,Formation of prostatic bud,1.514278574,NOG
+Organismal Injury and Abnormalities;Respiratory Disease,Respiratory distress syndrome,1.514278574,NCOR2
+Cardiovascular System Development and Function;Embryonic Development;Organ Development;Organ Morphology;Organismal Development;Tissue Development,Morphology of ventricular septum,1.514278574,MYH10
+Neurological Disease;Organismal Injury and Abnormalities,Hypomyelination of sciatic nerve,1.514278574,MAF
+Neurological Disease;Organismal Injury and Abnormalities,Akinesia,1.514278574,SLC12A5
+Cell Death and Survival;Cellular Function and Maintenance,Repair of plasma membrane,1.514278574,MYH10
+Cell Morphology;Hematological Disease;Organismal Injury and Abnormalities,Lack of myeloid progenitor cells,1.514278574,ADAR
+Cellular Development;Cellular Growth and Proliferation;Embryonic Development;Organismal Development;Tissue Morphology,Quantity of neural crest cells,1.514278574,NOG
+Cardiovascular Disease;Organismal Injury and Abnormalities,Abnormal morphology of aorta wall,1.514278574,LOX
+Cell-To-Cell Signaling and Interaction;Connective Tissue Development and Function;Skeletal and Muscular System Development and Function,Activation of myofibroblasts,1.514278574,CXCR4
+Connective Tissue Disorders;Organismal Injury and Abnormalities;Skeletal and Muscular Disorders,Abnormal morphology of short metacarpal bone,1.514278574,ROR2
+Cell-To-Cell Signaling and Interaction;Cellular Compromise;Connective Tissue Development and Function,Oxidative stress response of fibroblast cell lines,1.514278574,STIM1
+Neurological Disease;Organismal Injury and Abnormalities,Hypomyelination of axons,1.514278574,EBF2
+Organ Morphology;Organismal Injury and Abnormalities;Renal and Urological Disease,Atrophy of renal glomerulus,1.514278574,TCF21

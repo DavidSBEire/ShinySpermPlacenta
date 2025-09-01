@@ -1,0 +1,354 @@
+﻿Categories,Function,p-value (-log10),Genes
+Respiratory System Development and Function,Development of respiratory tract,3.496209317,FUZ;GRHL2;TMEM38B
+"Cell Death and Survival,Hematological System Development and Function,Organismal Injury and Abnormalities",Cell viability of thymocytes,3.490797478,JAK3;RAD9A
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development",Patterning of cerebral cortex,3.295849483,BLOC1S2;PAX6
+Respiratory System Development and Function,Respiratory system development,3.254144805,CCBE1;FUZ;GRHL2;TMEM38B
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal splenic cell ratio,3.201349355,HMOX1;JAK3
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of diencephalon,3.137272472,PAX6;SLIT2
+Cellular Movement,Invasion of cells,3.124938737,CCBE1;HMOX1;RAD9A;SLIT2
+"Inflammatory Response,Organismal Injury and Abnormalities",Chronic inflammation,3.057991947,HMOX1;JAK3
+Cell Morphology,Abnormal morphology of stem cells,3.057991947,BLOC1S2;SLIT2
+"Cardiovascular Disease,Organismal Injury and Abnormalities,Respiratory Disease",Hypertension of lung,3.019088062,HMOX1
+"Cellular Function and Maintenance,Cellular Growth and Proliferation",Production of unipolar brush progenitor cells,3.019088062,PAX6
+"Cell Death and Survival,Organismal Injury and Abnormalities",Cell death of cerebellar nuclear progenitor neurons,3.019088062,PAX6
+Cardiovascular System Development and Function,Neurovascular coupling,3.019088062,HMOX1
+"Cell Morphology,Cellular Assembly and Organization,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Nervous System Development and Function,Organismal Development,Tissue Development",Development of thalamocortical axons,3.019088062,PAX6
+"Immunological Disease,Organismal Injury and Abnormalities",Functional hyposplenism,3.019088062,HMOX1
+"Cellular Development,Tissue Development",Differentiation of basal stem cells,3.019088062,GRHL2
+"Cell Morphology,Cellular Assembly and Organization,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Nervous System Development and Function,Organismal Development,Tissue Development",Development of corticofugal fibers,3.019088062,PAX6
+"Developmental Disorder,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Polydactyly of paw,3.019088062,FUZ
+"Cell Death and Survival,Cell Morphology,Nervous System Development and Function,Neurological Disease,Organismal Injury and Abnormalities",Loss of unipolar brush cells,3.019088062,PAX6
+Organismal Injury and Abnormalities,Hypertrophy of intestinal villus,3.019088062,SLIT2
+"Cell Morphology,Cellular Assembly and Organization,Cellular Function and Maintenance",Extension of axon-like process,3.019088062,SLIT2
+"Immunological Disease,Organismal Injury and Abnormalities",Lack of thymic corpuscle,3.019088062,JAK3
+"Cell Morphology,Cellular Development,Embryonic Development",Ventralization of progenitor cells,3.019088062,PAX6
+"Organismal Injury and Abnormalities,Renal and Urological Disease",Hematuria of renal glomerulus,3.019088062,GNE
+"Cell Death and Survival,Organismal Injury and Abnormalities",Cell death of unipolar brush cells,3.019088062,PAX6
+"Cellular Movement,Nervous System Development and Function",Positioning of spiral ganglion cells,3.019088062,SLIT2
+Cell Cycle,S phase of neuronal progenitor cells,3.019088062,PAX6
+"Cell-To-Cell Signaling and Interaction,Cellular Growth and Proliferation,Hematological System Development and Function",Stimulation of CD8+ T lymphocyte,3.019088062,HMOX1
+"Cellular Development,Hematological System Development and Function,Lymphoid Tissue Structure and Development",Maturation of bone marrow-derived immature dendritic cells,3.019088062,HMOX1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of insular cortex,3.019088062,PAX6
+"Embryonic Development,Organismal Development,Tissue Development",Development of optic cup,3.019088062,PAX6
+"Lipid Metabolism,Molecular Transport,Nucleic Acid Metabolism,Small Molecule Biochemistry",Quantity of 3-hydroxy-3-methylglutaryl-coenzyme A,3.019088062,KLB
+"Cell-To-Cell Signaling and Interaction,Cellular Compromise",Oxidative stress response of melanoma cell lines,3.019088062,HMOX1
+"Cellular Development,Cellular Growth and Proliferation,Nervous System Development and Function,Organismal Development,Tissue Development",Development of catecholaminergic neurons,3.019088062,PAX6
+"Organ Morphology,Respiratory System Development and Function,Tissue Morphology",Quantity of lung tissue,3.019088062,HMOX1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of endopiriform nucleus,3.019088062,PAX6
+"Immunological Disease,Organismal Injury and Abnormalities",Fibrosis of red pulp,3.019088062,HMOX1
+"Connective Tissue Disorders,Developmental Disorder,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Congenital malformation of sternum,3.019088062,FUZ
+"Connective Tissue Disorders,Developmental Disorder,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Congenital malformation of long bones,3.019088062,FUZ
+"Cell Morphology,Hematological System Development and Function",Delay in initiation of conversion of inflammatory macrophages,3.019088062,HMOX1
+"Cancer,Organismal Injury and Abnormalities,Reproductive System Disease",Initiation of tumorigenesis of breast cancer cell lines,3.019088062,GRHL2
+"Cell Morphology,Hematological System Development and Function",Delay in initiation of conversion of M2 macrophages,3.019088062,HMOX1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of spinal cord,2.841637508,FUZ;PAX6
+"Embryonic Development,Nervous System Development and Function,Organismal Development",Development of central nervous system,2.769551079,BLOC1S2;FUZ;GRHL2;PAX6;SLIT2
+"Embryonic Development,Organismal Development,Skeletal and Muscular System Development and Function",Morphogenesis of embryonic digit,2.759450752,FUZ;GRHL2
+"Cardiovascular System Development and Function,Cell Morphology,Embryonic Development,Hematological System Development and Function,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Budding of endothelial cells,2.718966633,CCBE1
+Free Radical Scavenging,Concentration of reactive oxygen species,2.718966633,HMOX1
+"Hematological Disease,Organismal Injury and Abnormalities",Leakage of plasma,2.718966633,HMOX1
+"Cancer,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Growth of rhabdomyosarcoma,2.718966633,HMOX1
+"Cellular Movement,Nervous System Development and Function",Positioning of cholinergic neurons,2.718966633,SLIT2
+"Developmental Disorder,Organismal Injury and Abnormalities",Ciliopathy,2.718966633,FUZ
+"Cell Morphology,Cellular Development,Embryonic Development,Organismal Development",Patterning of primordial cells,2.718966633,PAX6
+"Cell-To-Cell Signaling and Interaction,Embryonic Development,Organ Development,Organismal Development,Skeletal and Muscular System Development and Function,Tissue Development",Aggregation of myoepithelial cells,2.718966633,SLIT2
+"Embryonic Development,Nervous System Development and Function,Organismal Development,Tissue Development",Formation of neural crest,2.718966633,FUZ
+"Cardiovascular System Development and Function,Cellular Growth and Proliferation,Organ Development",Proliferation of epicardial cells,2.718966633,CCBE1
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development,Visual System Development and Function",Development of amacrine cells,2.718966633,PAX6
+"Hereditary Disorder,Neurological Disease,Organismal Injury and Abnormalities",Spinocerebellar ataxia type 3,2.718966633,FUZ
+"Cell Cycle,Nervous System Development and Function",Cell cycle progression of radial glial cells,2.718966633,PAX6
+"Connective Tissue Disorders,Developmental Disorder,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Congenital malformation of rib,2.718966633,FUZ
+"Cancer,Hematological Disease,Immunological Disease,Organismal Injury and Abnormalities",Early precursor T-cell acute lymphoblastic leukemia,2.718966633,JAK3
+Cellular Movement,Invasion by epicardium-derived cells,2.718966633,CCBE1
+"Skeletal and Muscular System Development and Function,Tissue Development",Accumulation of vascular smooth muscle cells,2.718966633,HMOX1
+Cellular Response to Therapeutics,Radioresistance of carcinoma cell lines,2.718966633,MED16
+Tissue Morphology,Cleavage of glomerular basement membrane,2.718966633,GNE
+"Nervous System Development and Function,Tissue Morphology",Quantity of catecholaminergic neurons,2.718966633,PAX6
+"Cellular Development,Tissue Development",Transdifferentiation of retinal pigment epithelium,2.718966633,PAX6
+Tissue Morphology,Thickness of fibrous cap,2.718966633,HMOX1
+Cellular Development,Differentiation of ciliated cells,2.718966633,GRHL2
+Cellular Development,Differentiation of cerebral neocortex,2.718966633,PAX6
+"Cell-To-Cell Signaling and Interaction,Cellular Compromise",Oxidative stress response of macrophage cancer cell lines,2.718966633,HMOX1
+"Gastrointestinal Disease,Hepatic System Development and Function,Hepatic System Disease,Organismal Injury and Abnormalities",Abnormal morphology of small gallbladder,2.718966633,KLB
+"Lipid Metabolism,Molecular Transport,Small Molecule Biochemistry",Abnormal quantity of ketone body,2.718966633,KLB
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Tissue Development",Morphogenesis of heart ventricle,2.684029655,GRHL2;SLIT2
+Organismal Injury and Abnormalities,Abnormal morphology of abdomen,2.673664139,CCBE1;GNE;HMOX1;JAK3;KLB;SLIT2
+Cell Signaling,Cell surface receptor linked signal transduction,2.657577319,FUZ;JAK3;PAX6
+Organismal Development,Morphogenesis of gland,2.647817482,PAX6;SLIT2
+"Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Respiratory System Development and Function,Tissue Development",Morphogenesis of larynx,2.542118103,FUZ
+"Hematological Disease,Immunological Disease,Organismal Injury and Abnormalities",Severe lymphopenia,2.542118103,JAK3
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of habenula,2.542118103,PAX6
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of intermediate zone,2.542118103,BLOC1S2
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of dorsal thalamus,2.542118103,PAX6
+"Cardiovascular System Development and Function,Organ Development",Recovery of heart ventricle,2.542118103,HMOX1
+"Cardiovascular Disease,Organismal Injury and Abnormalities",Sepsis-induced cardiac injury,2.542118103,HMOX1
+"Cellular Compromise,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders,Tissue Morphology",Disarray of myofibrils,2.542118103,HMOX1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of piriform cortex,2.542118103,PAX6
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Proliferation of cortical precursor cells,2.542118103,PAX6
+"Carbohydrate Metabolism,Small Molecule Biochemistry",Synthesis of N-acetylneuraminic acid,2.542118103,GNE
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of precerebellar nucleus,2.542118103,PAX6
+"Cell Cycle,Nervous System Development and Function",Cell cycle progression of cortical neurons,2.542118103,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of optic chiasm,2.542118103,SLIT2
+Organismal Injury and Abnormalities,Abnormal morphology of body cavity,2.469800302,CCBE1;GNE;HMOX1;JAK3;KLB;SLIT2;TMEM38B
+"Cell Death and Survival,Endocrine System Disorders,Gastrointestinal Disease,Organismal Injury and Abnormalities",Cell death of islet cells,2.443697499,PAX6;SLIT2
+"Cellular Development,Cellular Growth and Proliferation,Tissue Development",Development of stem cells,2.443697499,PAX6;RAD9A
+"Hematological System Development and Function,Tissue Morphology",Abnormal quantity of leukocytes,2.435333936,HMOX1;JAK3
+"Embryonic Development,Organismal Development,Tissue Development",Development of tail bud,2.417936637,SLIT2
+"Cellular Development,Cellular Growth and Proliferation,Digestive System Development and Function,Embryonic Development,Endocrine System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of beta islet cells,2.417936637,PAX6
+"Organismal Injury and Abnormalities,Respiratory Disease,Respiratory System Development and Function",Inflation of lung,2.417936637,CCBE1
+"Cardiovascular Disease,Cardiovascular System Development and Function,Organ Morphology,Organismal Development,Organismal Injury and Abnormalities",Mass of right ventricle,2.417936637,HMOX1
+"Cellular Movement,Nervous System Development and Function",Guidance of thalamocortical axons,2.417936637,SLIT2
+"Cell-mediated Immune Response,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Embryonic Development,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Lymphopoiesis of T lymphocytes,2.417936637,JAK3
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of ophthalmic branch of trigeminal ganglion,2.417936637,SLIT2
+"Cellular Function and Maintenance,Cellular Movement,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development",Presence of thymocytes,2.417936637,JAK3
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of anterior horn of the spinal cord,2.417936637,PAX6
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organismal Development,Tissue Development",Cardiogenesis,2.417936637,CCBE1;FUZ;GRHL2;SLIT2
+"Embryonic Development,Organ Development,Organismal Development,Respiratory System Development and Function,Tissue Development",Formation of lung,2.370590401,CCBE1;GRHL2;TMEM38B
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development,Visual System Development and Function",Development of retina,2.341988603,PAX6;SLIT2
+"Carbohydrate Metabolism,Nucleic Acid Metabolism,Small Molecule Biochemistry",Synthesis of CMP-sialic acid,2.321481621,GNE
+"Cell Morphology,Cellular Assembly and Organization,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Embryonic Development,Organ Development,Organismal Development,Renal and Urological System Development and Function,Tissue Development",Ciliogenesis of primary cilia,2.321481621,FUZ
+"Cell Cycle,Gene Expression",Binding of STAT5 binding site,2.321481621,JAK3
+"Molecular Transport,Small Molecule Biochemistry",Quantity of heme,2.321481621,HMOX1
+"Developmental Disorder,Hereditary Disorder,Ophthalmic Disease,Organismal Injury and Abnormalities",Hypoplasia of iris,2.321481621,PAX6
+"Developmental Disorder,Ophthalmic Disease,Organismal Injury and Abnormalities",Aniridia,2.321481621,PAX6
+"Developmental Disorder,Hereditary Disorder,Immunological Disease,Metabolic Disease,Organismal Injury and Abnormalities",Severe combined immunodeficiency,2.321481621,JAK3
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Organismal Development,Tissue Development",Colony formation of embryonic stem cells,2.321481621,RAD9A
+"Embryonic Development,Organismal Development",Development of body trunk,2.317854924,CCBE1;FUZ;GRHL2;PAX6;SLIT2;TMEM38B
+"Cellular Development,Tissue Development",Differentiation of epithelial cells,2.306273051,GRHL2;PAX6;TMEM38B
+"Embryonic Development,Organismal Development",Patterning of rostrocaudal axis,2.288192771,FUZ;PAX6
+"Cell Signaling,Molecular Transport,Small Molecule Biochemistry,Vitamin and Mineral Metabolism",Release of Ca2+,2.266000713,SLIT2;TMEM38B
+"Organismal Injury and Abnormalities,Renal and Urological Disease",Abnormal morphology of urinary system,2.261219442,GNE;HMOX1;SLIT2
+"Embryonic Development,Hair and Skin Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of skin,2.254925208,FUZ;GRHL2;PAX6
+"Cell-To-Cell Signaling and Interaction,Cellular Movement,Nervous System Development and Function",Contact repulsion of axons,2.241845378,SLIT2
+Cellular Assembly and Organization,Remodeling of F-actin structure,2.241845378,SLIT2
+Tissue Morphology,Quantity of extracellular matrix,2.241845378,TMEM38B
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organ Morphology,Organismal Development,Tissue Development,Visual System Development and Function",Size of lens,2.241845378,PAX6
+Cellular Response to Therapeutics,Drug resistance of carcinoma cell lines,2.241845378,MED16
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development",Dorsal-ventral axis patterning of forebrain,2.241845378,PAX6
+"Dermatological Diseases and Conditions,Organismal Injury and Abnormalities",Alopecia areata,2.241845378,JAK3
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organismal Development,Tissue Development",Development of heart septum,2.237321436,FUZ;SLIT2
+Molecular Transport,Export of heavy metal,2.175223538,HMOX1
+"Connective Tissue Development and Function,Embryonic Development,Organismal Development,Skeletal and Muscular System Development and Function,Tissue Development",Morphogenesis of embryonic skull vault,2.175223538,FUZ
+Cell Cycle,Arrest in G1 phase of bone marrow cell lines,2.175223538,JAK3
+"Cell Morphology,Cellular Assembly and Organization,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Nervous System Development and Function,Organismal Development,Tissue Development",Development of sensory projections,2.175223538,SLIT2
+Cell Cycle,Exit from cell cycle progression of neuronal progenitor cells,2.175223538,PAX6
+"Cell-To-Cell Signaling and Interaction,Cellular Function and Maintenance,Inflammatory Response",Phagocytosis by dendritic cells,2.175223538,HMOX1
+"Hair and Skin Development and Function,Organ Development",Regrowth of hair,2.175223538,JAK3
+"Cell Morphology,Nervous System Development and Function,Tissue Morphology",Morphology of radial glial cells,2.175223538,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of pallium,2.175223538,PAX6
+"Cellular Development,Nervous System Development and Function,Tissue Development",Differentiation of cortical neurons,2.175223538,PAX6
+"Cellular Development,Cellular Growth and Proliferation,Nervous System Development and Function,Organ Development,Tissue Development",Outgrowth of dorsal root ganglion cells,2.175223538,SLIT2
+Cellular Function and Maintenance,Endocytosis by dendritic cells,2.175223538,HMOX1
+"Cell Morphology,Cellular Assembly and Organization,Cellular Function and Maintenance,Nervous System Development and Function",Extension of neurites,2.170053304,PAX6;SLIT2
+"Cellular Function and Maintenance,Cellular Growth and Proliferation",Production of cells,2.138465589,JAK3;PAX6
+Hematological System Development and Function,Hematocrit,2.132532512,CCBE1;HMOX1
+"Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Respiratory System Development and Function,Tissue Development",Morphogenesis of lung lobe,2.117475462,GRHL2
+Small Molecule Biochemistry,Metabolism of heme,2.117475462,HMOX1
+"Cardiovascular Disease,Organismal Injury and Abnormalities",Stabilization of atherosclerotic lesion,2.117475462,HMOX1
+"Cellular Assembly and Organization,DNA Replication, Recombination, and Repair",Formation of gamma H2AX nuclear focus,2.117475462,HMOX1
+"Embryonic Development,Organismal Development",Specification of dorsal-ventral axis,2.117475462,PAX6
+"Organismal Injury and Abnormalities,Respiratory Disease",Abnormal composition of pulmonary surfactant,2.117475462,TMEM38B
+"Ophthalmic Disease,Organismal Injury and Abnormalities",Abnormal morphology of pupil,2.117475462,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organ Morphology,Organismal Development,Tissue Development,Tissue Morphology,Visual System Development and Function",Morphology of retinal tissue,2.117475462,PAX6
+Cell Signaling,Smoothened signaling pathway,2.096367484,FUZ;PAX6
+"Cardiovascular System Development and Function,Cell Morphology",Shape change of vascular endothelial cells,2.066512712,CCBE1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Regionalization of telencephalon,2.066512712,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development,Visual System Development and Function",Development of lens tissue,2.066512712,PAX6
+"Cardiovascular Disease,Cardiovascular System Development and Function,Inflammatory Disease,Inflammatory Response,Organismal Injury and Abnormalities",Inflammation of aorta,2.066512712,HMOX1
+"Nervous System Development and Function,Skeletal and Muscular System Development and Function",Sensorimotor integration,2.066512712,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development",Regionalization of cerebral cortex,2.066512712,PAX6
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of nephrogenic zone,2.066512712,SLIT2
+"Carbohydrate Metabolism,Small Molecule Biochemistry",Metabolism of N-acetylneuraminic acid,2.066512712,GNE
+"Organismal Injury and Abnormalities,Organismal Survival",Perinatal death,2.050122296,BLOC1S2;HMOX1;SLIT2;TMEM38B
+"Embryonic Development,Organismal Development,Tissue Development,Tissue Morphology",Closure of neural tube,2.044793462,FUZ;GRHL2
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Proliferation of cortical neurons,2.020907099,PAX6
+Cell Morphology,Loss of brush border,2.020907099,HMOX1
+Cancer,Transformation of bone marrow cell lines,2.020907099,JAK3
+Cellular Movement,Invasion of bacteria,2.020907099,HMOX1
+"Cell Morphology,Hematological Disease,Immunological Disease,Organismal Injury and Abnormalities",Lack of natural killer cells,2.020907099,JAK3
+"Cardiovascular Disease,Organismal Injury and Abnormalities,Tissue Morphology",Degeneration of blood vessel,2.020907099,HMOX1
+"Cardiovascular Disease,Gastrointestinal Disease,Hepatic System Disease,Organismal Injury and Abnormalities",Reperfusion injury of liver,2.020907099,HMOX1
+"Cellular Development,Cellular Growth and Proliferation,Connective Tissue Development and Function,Hematological System Development and Function,Lymphoid Tissue Structure and Development,Tissue Development",Proliferation of peripheral T lymphocyte,2.020907099,JAK3
+"Cancer,Organismal Injury and Abnormalities",Transformation of bone marrow cells,2.020907099,JAK3
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of periarteriolar lymphoid sheath,2.020907099,JAK3
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Organismal Development,Tissue Development",Development of multilineage progenitor cells,2.020907099,PAX6
+"Lymphoid Tissue Structure and Development,Organismal Development,Tissue Morphology",Quantity of lymph vessel,2.020907099,CCBE1
+"Organismal Injury and Abnormalities,Reproductive System Disease",Abnormal morphology of lactiferous duct,2.020907099,SLIT2
+Cellular Movement,Invasion of prostate cancer cell lines,2.020907099,RAD9A
+"Hematological Disease,Organismal Injury and Abnormalities",Cyanosis,2.017728767,CCBE1;TMEM38B
+Cell Death and Survival,Apoptosis,2.008330993,BLOC1S2;CCBE1;HMOX1;JAK3;PAX6;RAD9A;TMEM38B
+"Cardiovascular System Development and Function,Organismal Development",Development of artery,1.987162775,FUZ;HMOX1
+"Lipid Metabolism,Molecular Transport,Small Molecule Biochemistry",Excretion of bile acid,1.978810701,KLB
+"Cell-To-Cell Signaling and Interaction,Cellular Function and Maintenance,Inflammatory Response",Phagocytosis of leukemia cell lines,1.978810701,HMOX1
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal thymus cell ratio of thymus gland,1.978810701,JAK3
+"Developmental Disorder,Immunological Disease,Organismal Injury and Abnormalities",Hypoplasia of thymus cortex,1.943095149,JAK3
+"Free Radical Scavenging,Lipid Metabolism,Molecular Transport,Small Molecule Biochemistry",Quantity of lipid peroxide,1.943095149,HMOX1
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development,Visual System Development and Function",Development of lacrimal gland,1.943095149,PAX6
+"Cardiovascular Disease,Organismal Injury and Abnormalities,Tissue Development,Tissue Morphology",Regression of blood vessel,1.943095149,HMOX1
+"Cellular Movement,Nervous System Development and Function",Guidance of axons,1.920818754,PAX6;SLIT2
+"Organismal Injury and Abnormalities,Renal and Urological Disease",Abnormal morphology of nephron,1.906578315,GNE;HMOX1
+Cellular Assembly and Organization,Function of lysosome,1.906578315,BLOC1S2
+Cell Cycle,Mitogenesis of bone marrow cell lines,1.906578315,JAK3
+"Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Reproductive System Development and Function,Tissue Development",Morphogenesis of lactiferous duct,1.906578315,SLIT2
+"Organismal Injury and Abnormalities,Renal and Urological Disease",Dilation of ureter,1.906578315,SLIT2
+Cellular Movement,Migration of cells,1.886056648,CCBE1;GRHL2;HMOX1;JAK3;PAX6;SLIT2
+Cell Cycle,Asymmetric division,1.876148359,PAX6
+Behavior,Ethanol preference,1.876148359,KLB
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Tissue Development",Morphogenesis of pulmonary valve,1.876148359,SLIT2
+"Digestive System Development and Function,Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Tissue Development",Morphogenesis of salivary gland,1.876148359,PAX6
+"Cellular Growth and Proliferation,Tissue Development",Proliferation of central nervous system cells,1.872895202,PAX6;SLIT2
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of lymph node,1.860120914,HMOX1;JAK3
+"Cellular Movement,Hematological System Development and Function,Immune Cell Trafficking",Migration of antigen presenting cells,1.860120914,HMOX1;SLIT2
+Cellular Movement,Migration of lung cancer cell lines,1.844663963,GRHL2
+"Cancer,Organismal Injury and Abnormalities,Reproductive System Disease",Metastasis of cervical cancer cell lines,1.844663963,HMOX1
+"Cell-mediated Immune Response,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Embryonic Development,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Development of gamma-delta T lymphocytes,1.844663963,JAK3
+"Cell Death and Survival,Cell Morphology",Loss of stem cells,1.844663963,SLIT2
+"Organismal Injury and Abnormalities,Respiratory Disease",Abnormal secretion of pulmonary surfactant,1.844663963,TMEM38B
+"Hematological System Development and Function,Tissue Morphology",Quantity of antigen presenting cells,1.844663963,CCBE1;HMOX1;JAK3
+"Connective Tissue Development and Function,Hematological System Development and Function,Hematopoiesis,Organismal Development,Tissue Morphology",Quantity of red blood cells,1.841637508,CCBE1;HMOX1
+"Embryonic Development,Hair and Skin Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of epidermis,1.832682665,FUZ;GRHL2
+"Cellular Movement,Hematological System Development and Function,Immune Cell Trafficking,Inflammatory Response",Migration of Langerhans cells,1.818156412,SLIT2
+"Nervous System Development and Function,Tissue Morphology",Quantity of radial glial cells,1.818156412,PAX6
+Cell Cycle,Arrest in G1 phase of hematopoietic cell lines,1.818156412,JAK3
+Organismal Injury and Abnormalities,Abnormal morphology of lens epithelium,1.818156412,PAX6
+"Cancer,Organismal Injury and Abnormalities",Neoplasia of leukocyte cell lines,1.818156412,JAK3
+"Neurological Disease,Organismal Injury and Abnormalities",Cerebral edema,1.818156412,HMOX1
+"Auditory Disease,Immunological Disease,Organismal Injury and Abnormalities",Contact hypersensitivity of ear,1.818156412,SLIT2
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of telencephalon,1.795880017,PAX6;SLIT2
+Cell Morphology,Permeabilization of mitochondrial outer membrane,1.793174124,BLOC1S2
+"Embryonic Development,Organismal Development,Tissue Development",Formation of placode,1.793174124,PAX6
+"Cardiovascular System Development and Function,Organ Development,Skeletal and Muscular System Development and Function",Function of cardiac muscle,1.787812396,HMOX1;TMEM38B
+Cellular Movement,Chemorepulsion,1.76700389,SLIT2
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of cortical plate,1.76700389,BLOC1S2
+"Lipid Metabolism,Small Molecule Biochemistry,Vitamin and Mineral Metabolism",Homeostasis of bile salt,1.76700389,KLB
+Cancer,Transformation of B-lymphocyte derived cell lines,1.76700389,JAK3
+"Cell Morphology,Cellular Movement,Nervous System Development and Function",Innervation of auditory hair cells,1.76700389,SLIT2
+"Cellular Development,Endocrine System Development and Function",Differentiation of beta islet cells,1.76700389,PAX6
+"Digestive System Development and Function,Organ Morphology,Organismal Development",Length of colon,1.744727495,JAK3
+"Gastrointestinal Disease,Hepatic System Disease,Organismal Injury and Abnormalities",Formation of gallstone,1.744727495,KLB
+"Cellular Function and Maintenance,Protein Synthesis",Biosynthesis of IL12,1.744727495,JAK3
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal lymph node cell ratio,1.744727495,HMOX1
+"Cardiovascular Disease,Connective Tissue Disorders,Hematological Disease,Hereditary Disorder,Organismal Injury and Abnormalities",Sickle cell anemia,1.744727495,HMOX1
+"Behavior,Nervous System Development and Function",Memory consolidation,1.744727495,PAX6
+"Cardiovascular Disease,Organismal Injury and Abnormalities,Respiratory Disease",Congestion of vasculature in lung,1.744727495,TMEM38B
+"Cell Death and Survival,Cell Morphology,Nervous System Development and Function,Neurological Disease,Organismal Injury and Abnormalities",Loss of cortical neurons,1.744727495,BLOC1S2
+"Developmental Disorder,Immunological Disease,Organismal Injury and Abnormalities",Agenesis of lymph node,1.744727495,JAK3
+Tissue Morphology,Quantity of stem cells,1.73754891,BLOC1S2;SLIT2
+"Cellular Movement,Nervous System Development and Function",Guidance of retinal ganglion cell axon,1.721246399,SLIT2
+"Organismal Injury and Abnormalities,Respiratory Disease",Abnormal morphology of alveolar saccule,1.721246399,TMEM38B
+"Cardiovascular Disease,Cell Death and Survival,Neurological Disease,Organismal Injury and Abnormalities,Skeletal and Muscular Disorders",Myocardial necrosis,1.721246399,HMOX1
+Organismal Functions,Abnormal energy expenditure,1.721246399,KLB
+"Cell-To-Cell Signaling and Interaction,Cellular Function and Maintenance,Hematological System Development and Function,Hematopoiesis,Inflammatory Response",Phagocytosis of thymocytes,1.721246399,HMOX1
+"Cancer,Immunological Disease,Organismal Injury and Abnormalities",Secondary neoplasm of lymph node,1.721246399,SLIT2
+Tissue Morphology,Quantity of cells,1.709965389,BLOC1S2;CCBE1;HMOX1;JAK3;PAX6;SLIT2;TMEM38B
+"Ophthalmic Disease,Organismal Injury and Abnormalities",Abnormal morphology of corneal stroma,1.701146924,PAX6
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of foregut,1.701146924,SLIT2
+"Ophthalmic Disease,Organismal Injury and Abnormalities",Abnormal morphology of iris,1.701146924,PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of striatum,1.701146924,PAX6
+"Embryonic Development,Organ Development,Organismal Development,Tissue Development",Development of sensory organ,1.701146924,GRHL2;PAX6;SLIT2
+Cellular Movement,Migration of tumor cell lines,1.690369833,GRHL2;SLIT2
+"Neurological Disease,Organismal Injury and Abnormalities",Abnormal morphology of telencephalon,1.690369833,BLOC1S2;PAX6
+"Cellular Assembly and Organization,Cellular Function and Maintenance,Cellular Movement,Nervous System Development and Function",Anterograde axonal transport,1.681936665,BLOC1S2
+"Cell Death and Survival,Cell Morphology,Nervous System Development and Function,Neurological Disease,Organismal Injury and Abnormalities",Loss of neurons,1.669586227,BLOC1S2;PAX6
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Tissue Development",Morphogenesis of aortic valve,1.661543506,SLIT2
+"Organismal Injury and Abnormalities,Renal and Urological Disease",Formation of cast in kidney,1.661543506,HMOX1
+"Cell Cycle,DNA Replication, Recombination, and Repair",DNA damage checkpoint,1.661543506,RAD9A
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of thymus cortex,1.661543506,JAK3
+"Gastrointestinal Disease,Organismal Injury and Abnormalities",Abnormal morphology of small Peyer's patches,1.661543506,JAK3
+"Nervous System Development and Function,Organ Morphology,Organismal Development",Size of brain,1.649751982,BLOC1S2;PAX6
+"Organismal Injury and Abnormalities,Respiratory Disease",Abnormal morphology of lung,1.649751982,CCBE1;TMEM38B
+"Cardiovascular Disease,Developmental Disorder,Organismal Injury and Abnormalities",Congenital heart disease,1.645891561,CCBE1;FUZ
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of subventricular zone,1.643974143,PAX6
+"Hematological System Development and Function,Inflammatory Response,Tissue Morphology",Quantity of myeloid dendritic cells,1.643974143,JAK3
+"Organ Development,Organismal Injury and Abnormalities,Renal and Urological Disease,Renal and Urological System Development and Function",Formation of glomerular crescent,1.643974143,HMOX1
+"Carbohydrate Metabolism,Molecular Transport,Small Molecule Biochemistry",Abnormal quantity of D-glucose,1.643974143,KLB
+"Cellular Development,Cellular Growth and Proliferation,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development,Tissue Development",Differentiation of antigen presenting cells,1.632644079,JAK3;PAX6
+Cell Death and Survival,Apoptosis of progenitor cells,1.630784143,JAK3;PAX6
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development",Stratification of cerebral cortex,1.625251654,BLOC1S2
+"Cellular Assembly and Organization,Cellular Function and Maintenance",Organization of endoplasmic reticulum,1.625251654,TMEM38B
+"Cell-mediated Immune Response,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Embryonic Development,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Development of Th2 cells,1.625251654,JAK3
+"Cardiovascular Disease,Hematological Disease,Organismal Injury and Abnormalities",Microcytic anemia,1.625251654,HMOX1
+"Gastrointestinal Disease,Hepatic System Disease,Organismal Injury and Abnormalities",Failure of liver,1.625251654,HMOX1
+"Cellular Development,Tissue Development",Differentiation of glandular epithelial cells,1.609064893,PAX6
+"Cardiovascular Disease,Organismal Injury and Abnormalities",Right ventricular dilatation,1.609064893,HMOX1
+Cell Morphology,Abnormal morphology of lysosome,1.609064893,BLOC1S2
+"Lipid Metabolism,Molecular Transport,Small Molecule Biochemistry",Abnormal quantity of cholesterol,1.609064893,KLB
+"Hematological Disease,Organismal Injury and Abnormalities",Anisocytosis,1.609064893,HMOX1
+"Cardiovascular System Development and Function,Skeletal and Muscular System Development and Function",Function of vascular smooth muscle,1.59345982,HMOX1
+"Cell Morphology,Organismal Injury and Abnormalities,Respiratory Disease",Abnormal morphology of type II pneumocytes,1.59345982,TMEM38B
+"Cellular Movement,Nervous System Development and Function",Migration of neurons,1.590066877,PAX6;SLIT2
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of metanephric bud,1.576754126,SLIT2
+"Cardiovascular System Development and Function,Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development,Visual System Development and Function",Angiogenesis of retina,1.576754126,SLIT2
+"Cell Morphology,Cellular Assembly and Organization,Cellular Development,Cellular Function and Maintenance,Cellular Growth and Proliferation,Nervous System Development and Function,Organismal Development,Tissue Development",Axonogenesis,1.576754126,PAX6;SLIT2
+Organismal Injury and Abnormalities,Abnormal morphology of thoracic cavity,1.567030709,CCBE1;HMOX1;JAK3;TMEM38B
+Organismal Development,Development of exocrine gland,1.555955204,PAX6;SLIT2
+"Cell Morphology,Cellular Function and Maintenance,DNA Replication, Recombination, and Repair",Double-stranded DNA break repair of cells,1.548213564,RAD9A
+"Developmental Disorder,Immunological Disease,Organismal Injury and Abnormalities",Hypoplasia of lymph node,1.548213564,JAK3
+Cellular Function and Maintenance,Function of antigen presenting cells,1.54515514,CCBE1;JAK3
+"Carbohydrate Metabolism,Cellular Function and Maintenance,Small Molecule Biochemistry",Homeostasis of D-glucose,1.542118103,CCDC186;KLB
+"Embryonic Development,Organ Development,Organismal Development,Respiratory System Development and Function,Tissue Development",Alveologenesis of lung,1.53313238,TMEM38B
+Cellular Development,Fate determination of cells,1.53313238,PAX6
+"Cell Death and Survival,Embryonic Development",Cell viability of embryonic stem cells,1.53313238,RAD9A
+"Cellular Development,Cellular Growth and Proliferation",Proliferation of prostate cancer cell lines,1.53313238,HMOX1
+"Metabolic Disease,Organismal Injury and Abnormalities",Acidosis,1.53313238,TMEM38B
+Cellular Compromise,Damage of mitochondria,1.53313238,HMOX1
+"Cellular Movement,Hematological System Development and Function,Immune Cell Trafficking,Inflammatory Response",Migration of peritoneal macrophages,1.53313238,HMOX1
+"Cardiovascular System Development and Function,Organismal Development",Angiogenesis,1.524328812,CCBE1;FUZ;HMOX1;SLIT2
+"Cardiovascular System Development and Function,Embryonic Development,Hematological System Development and Function,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Development of lymph vessel,1.519993057,CCBE1
+"Lipid Metabolism,Molecular Transport,Nucleic Acid Metabolism,Small Molecule Biochemistry",Concentration of acetyl-coenzyme A,1.519993057,KLB
+Cellular Function and Maintenance,Cellular homeostasis,1.510041521,CCDC186;HMOX1;JAK3;KLB;TMEM38B
+Respiratory System Development and Function,Compliance of lung,1.507239611,CCBE1
+"Embryonic Development,Organ Development,Organismal Development,Tissue Development",Development of organ in embryo,1.494850022,GRHL2
+"Cell Morphology,Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of dendritic cells,1.494850022,JAK3
+"Developmental Disorder,Organismal Injury and Abnormalities",Dysgenesis,1.490797478,HMOX1;JAK3;PAX6
+"Cell Death and Survival,Embryonic Development",Apoptosis of embryonic stem cells,1.48148606,RAD9A
+"Cellular Movement,Hematological System Development and Function,Immune Cell Trafficking,Inflammatory Response",Migration of phagocytes,1.478861916,HMOX1;SLIT2
+"Cell Morphology,Organismal Injury and Abnormalities,Renal and Urological Disease",Effacement of pedicels,1.469800302,GNE
+Hair and Skin Development and Function,Re-epithelialization,1.469800302,PAX6
+"Cell Morphology,Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of CD4+ T-lymphocytes,1.469800302,JAK3
+"Cellular Development,Cellular Growth and Proliferation,Hematological System Development and Function,Hematopoiesis,Lymphoid Tissue Structure and Development,Tissue Development",Differentiation of phagocytes,1.468521083,JAK3;PAX6
+Cellular Function and Maintenance,Function of phagocytes,1.463441557,CCBE1;JAK3
+"Embryonic Development,Organismal Development",Morphogenesis of head,1.459670525,FUZ;PAX6
+"Hematological System Development and Function,Lymphoid Tissue Structure and Development,Organ Morphology,Organismal Development,Tissue Morphology",Size of thymus gland,1.458420756,JAK3
+"Cancer,Organismal Injury and Abnormalities,Reproductive System Disease",Neoplasia of breast cancer cell lines,1.457174573,GRHL2;SLIT2
+"Cardiovascular System Development and Function,Organ Development",Heart rate,1.449771647,HMOX1;TMEM38B
+"Cell Morphology,Cellular Function and Maintenance",Macroautophagy of cells,1.447331784,HMOX1
+"Cardiovascular System Development and Function,Organ Morphology,Skeletal and Muscular System Development and Function,Tissue Morphology",Quantity of cardiomyocytes,1.447331784,TMEM38B
+"Cell Morphology,Cellular Development,Cellular Growth and Proliferation,Organismal Development,Tissue Development",Morphogenesis of epithelial cells,1.447331784,GRHL2
+"Cell Death and Survival,Organismal Injury and Abnormalities",Cell death of immune cells,1.438898616,HMOX1;JAK3;RAD9A
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organismal Development,Tissue Development",Formation of brain,1.435333936,GRHL2;PAX6;SLIT2
+"Immunological Disease,Inflammatory Disease,Organismal Injury and Abnormalities",Enlargement of spleen,1.43062609,HMOX1;JAK3
+"Cardiovascular System Development and Function,Cellular Movement",Migration of vascular endothelial cells,1.424812155,CCBE1
+"Cardiovascular Disease,Hematological Disease,Organismal Injury and Abnormalities",Anemia,1.420216403,CCBE1;HMOX1
+"Hematological System Development and Function,Inflammatory Response,Tissue Morphology",Quantity of phagocytes,1.41453927,CCBE1;HMOX1;JAK3
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of mesenteric lymph node,1.41453927,JAK3
+"Cell Morphology,Hematological Disease,Immunological Disease,Organismal Injury and Abnormalities",Lack of B lymphocytes,1.41453927,JAK3
+"Gastrointestinal Disease,Inflammatory Disease,Inflammatory Response,Organismal Injury and Abnormalities",Inflammation of stomach,1.404503778,HMOX1
+"Organismal Injury and Abnormalities,Respiratory Disease",Abnormal morphology of interalveolar septa,1.404503778,TMEM38B
+"Cardiovascular System Development and Function,Embryonic Development,Organ Development,Organ Morphology,Organismal Development,Tissue Development",Morphogenesis of ventricular septum,1.393618635,SLIT2
+"Cell Cycle,Gene Expression",Binding of DNA endogenous promoter,1.393618635,JAK3
+"Cellular Movement,Hematological System Development and Function,Immune Cell Trafficking,Inflammatory Response",Cell movement of phagocytes,1.389339837,HMOX1;JAK3;SLIT2
+"Cardiovascular System Development and Function,Cellular Function and Maintenance,Organ Development,Skeletal and Muscular System Development and Function,Tissue Development",Function of cardiomyocytes,1.384049948,TMEM38B
+"Gastrointestinal Disease,Hepatic System Development and Function,Hepatic System Disease,Organismal Injury and Abnormalities",Abnormal morphology of hepatobiliary system,1.379863945,CCBE1;KLB
+"Cardiovascular System Development and Function,Organ Development",Heart beat,1.374687549,TMEM38B
+"Embryonic Development,Nervous System Development and Function,Organ Development,Organ Morphology,Organismal Development,Tissue Development,Visual System Development and Function",Morphology of cornea,1.374687549,PAX6
+"Immunological Disease,Organismal Injury and Abnormalities",Abnormal morphology of white pulp,1.374687549,JAK3
+"Cellular Function and Maintenance,Cellular Growth and Proliferation",Production of lymphoid cells,1.374687549,JAK3
+"Cellular Development,Cellular Growth and Proliferation,Embryonic Development,Hematological System Development and Function,Hematopoiesis,Humoral Immune Response,Lymphoid Tissue Structure and Development,Organ Development,Organismal Development,Tissue Development",Arrest in differentiation of B lymphocytes,1.36552273,JAK3
+"Developmental Disorder,Organismal Injury and Abnormalities",Abnormal morphology of embryonic tissue,1.359518563,BLOC1S2;RAD9A;SLIT2
+"Hematological Disease,Organismal Injury and Abnormalities,Respiratory Disease",Hypoxia,1.356547324,TMEM38B
+"Organismal Injury and Abnormalities,Organismal Survival",Organismal death,1.353596274,BLOC1S2;CCBE1;GNE;HMOX1;RAD9A;SLIT2;TMEM38B
+"Nutritional Disease,Organismal Injury and Abnormalities",Weight loss,1.335358024,KLB;PAX6
+"Embryonic Development,Organ Development,Organismal Development,Renal and Urological System Development and Function,Tissue Development",Formation of kidney,1.333482019,FUZ;SLIT2
+"Embryonic Development,Organismal Development",Development of head,1.332547047,FUZ;GRHL2;PAX6;SLIT2
+"Cellular Development,Cellular Growth and Proliferation",Expansion of myeloid cells,1.329754147,JAK3
+"Cell Death and Survival,Organismal Injury and Abnormalities",Apoptosis of splenocytes,1.329754147,JAK3
+Cancer,Cell transformation,1.322393047,GRHL2;HMOX1;JAK3;RAD9A;SLIT2
+"Embryonic Development,Endocrine System Development and Function,Organ Development,Organismal Development,Tissue Development",Development of pituitary gland,1.321481621,PAX6
+Cell Death and Survival,Apoptosis of renal tubule,1.321481621,HMOX1
+"Gastrointestinal Disease,Organismal Injury and Abnormalities",Abnormal morphology of digestive system,1.314258261,CCBE1;JAK3;KLB
+"Cell Morphology,Cellular Assembly and Organization,Cellular Function and Maintenance",Assembly of non-motile cilium,1.313363731,FUZ
+Cell Signaling,Enzyme linked receptor protein signaling pathway,1.313363731,JAK3
+"Embryonic Development,Organismal Development,Skeletal and Muscular System Development and Function",Morphogenesis of embryonic skeleton,1.305394801,FUZ
+"Nervous System Development and Function,Tissue Morphology",Quantity of oligodendrocytes,1.305394801,PAX6
+"Embryonic Development,Organismal Development",Development of abdomen,1.301899454,FUZ;PAX6;SLIT2
